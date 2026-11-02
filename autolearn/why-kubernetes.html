@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap">
-<!-- AutoLearn part 1 mini module (Oct 24-28 2026). v10: public copy on github.io reaches Claude through Aneesh's relay (RELAY below); inside claude.ai nothing changes. v9: pictures show on their own when they should help (a process or structure card AND the idea is new to you, or you just struggled, or energy is low, or you paused 25 s on a card); otherwise behind the button. ?pics=random flips a coin per card for testing. v8: after the warm-up, a short animation of what Kube heard (bars rise a little, never all the way). Feedback says exactly what you got and what's missing, each highlight has a short reason; checks are judged against what the question asks. Opening a branch zooms into it: the box becomes the focus, the rest shrinks to a row of small pills. v7: less on screen. A side question opens as just the question; its branches appear only after a guess or "Just show me", and you pick one. New words go quietly into a word bank (no pop-ups, no word strip). Pictures only on "Show me a picture" (try-its keep theirs). Redrawn want/look/fix loop. v6: back button on the big picture, a clearer thermostat picture, your answer highlighted (green right, yellow mixed up, red wrong) with fewer words, multiple choice mixed in (a right pick still asks why), and Kube's tips in the corner are off (KUBE_TIPS). v5: keys first, then warm-up or straight to learning; several questions to start; Kube's read of your energy (shown, and it decides how many extras Kube offers); side questions ask before a guess, and your answer sits in the middle with the questions branching out; word checks for fuzzy definitions; follow-ups offered, never forced. v4: Kube's read now steers the lesson (misconceptions first, lowest confidence next, fixes offered on the spot), and a right answer isn't proof: three levels (said it, applied it, explained why) cap the confidence. v3: the side-by-side is always shown (group A is the default; narrow screens get a top strip). v2 added Kube's live read of what the learner understands (an A/B experiment, data saved per run).
+<!-- AutoLearn part 1 mini module (Oct 24-Nov 2 2026). v20: why verdict in plain words and upgraded when a follow-up clears it; word check asks what "X" means; a breather picture no longer ticks a side question; voice: 🎤 Talk button shows Ctrl+M, Ctrl+M toggles dictation, key bar says so (or that voice needs the live site). v19: a warm-up that shows no known ideas opens the map with only question 1. v18: no repeats (Kube remembers every follow-up it asked and everything said on an idea; near-duplicate follow-ups are dropped; a right check that already says why skips the why step); what is wrong pops out of the phrase as a side note and folds back in (tap the phrase to see it again) instead of text underneath; graph view on wide screens (question + answer stay left, follow-ups branch right on wires); the why step uses the same highlight + bubble flow; energy also reads tab switches and time since the last answer. v17: back-and-forth decided by progress, not counting: an answer that moves forward keeps the questions coming; flat once = one picture/line then ask; flat twice = teach (picture, no more probes, no retry); flat 3 = offer another topic; answers getting shorter or low energy = multiple choice. v16: the Mastery pill only rises on real evidence: ideas with no evidence count 0 (was up to 15), no +10 slack over the per-idea average, and it never rises right after "I don't know". v15: less questioning at once. After 3 typed answers in a row (or low energy) a picture from the library replaces the next follow-up and the next guess/check opens as multiple choice; after 3 misses on one idea Kube stops digging, shows a picture and offers another topic (that idea is not steered back to for 3 min). Every question proofread to make sense on its own; Claude-written questions follow CLEAR. v14: one piece at a time. No time shown. Answers (warm-up, guesses, checks) light up phrase by phrase (green right, yellow mixed up, red wrong) instead of Kube commenting; then a follow-up bubble comes out of the phrase Kube wants to dig into, with its own small answer box; the verdict, what is missing and the buttons fade in only after. A Mastery pill (top right) counts up with +N and a glow when Kube's read rises (never shows a drop). v13: fewer words. A library: an idea opens with only its question; Kube pulls ONE card in after reading a guess that misses (or Just show me), offers the card that fills the gap after a missed check, and the rest sit behind a small More (N) chip. Kube's read hidden until R / the small top-right button; map cards lose proof dots and reasons; pictures only after a struggle. The warm-up adapts (up to 6: right answers move on along the chain or go deeper, misses drill down to the basics). After it, "You already know" bullets land one by one, then Kubernetes opens in the middle and the questions branch off one by one. v12 (test day): a 15-minute clock at the bottom (?mins=N, ?mins=0 off) with "N of 6 ideas · about M min left"; at ~11 and ~13 min Kube offers to explain it back (never forced); a host-only problems report (end screen link, or "Host: past runs" on the start screen): per-idea got it / shaky / mixed up / missing / never reached with their words, plus a timeline of stuck moments; copy as text, name the tester. Idea 1 gets "Why not just buy one huge server?". v11: like the gap chat, Kube marks vague / unsure / mixed-up spots in an answer (dashed underline) and asks a follow-up built on those words (max 2 per answer, Skip always there; guesses, right checks, partial whys, teach-back). v10: public copy on github.io reaches Claude through Aneesh's relay (RELAY below); inside claude.ai nothing changes. v9: pictures show on their own when they should help (a process or structure card AND the idea is new to you, or you just struggled, or energy is low, or you paused 25 s on a card); otherwise behind the button. ?pics=random flips a coin per card for testing. v8: after the warm-up, a short animation of what Kube heard (bars rise a little, never all the way). Feedback says exactly what you got and what's missing, each highlight has a short reason; checks are judged against what the question asks. Opening a branch zooms into it: the box becomes the focus, the rest shrinks to a row of small pills. v7: less on screen. A side question opens as just the question; its branches appear only after a guess or "Just show me", and you pick one. New words go quietly into a word bank (no pop-ups, no word strip). Pictures only on "Show me a picture" (try-its keep theirs). Redrawn want/look/fix loop. v6: back button on the big picture, a clearer thermostat picture, your answer highlighted (green right, yellow mixed up, red wrong) with fewer words, multiple choice mixed in (a right pick still asks why), and Kube's tips in the corner are off (KUBE_TIPS). v5: keys first, then warm-up or straight to learning; several questions to start; Kube's read of your energy (shown, and it decides how many extras Kube offers); side questions ask before a guess, and your answer sits in the middle with the questions branching out; word checks for fuzzy definitions; follow-ups offered, never forced. v4: Kube's read now steers the lesson (misconceptions first, lowest confidence next, fixes offered on the spot), and a right answer isn't proof: three levels (said it, applied it, explained why) cap the confidence. v3: the side-by-side is always shown (group A is the default; narrow screens get a top strip). v2 added Kube's live read of what the learner understands (an A/B experiment, data saved per run).
      v1: One part only: why Kubernetes exists.
      Flow: a short talk (what do you know?) -> the ship picture -> a map that grows from what you know ->
      each side question opens its own small map of diagrams -> teach it back. Keyboard only: arrows + Enter. -->
@@ -105,7 +105,9 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.02em;margin
 .answer textarea{flex:1;min-height:64px;resize:vertical;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--surface-2);font-size:17px}
 .answer textarea:focus{outline:none;border-color:var(--accent)}
 .mic{border:1.5px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:12px;padding:0 12px;font:500 14px var(--display)}
-.mic.on{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.mic.on{background:var(--wrong);border-color:var(--wrong);color:#fff;animation:micPulse 1.2s ease-in-out infinite}
+.mic{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:74px}.mic small{font:500 10px var(--mono);opacity:.7}
+@keyframes micPulse{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--wrong) 25%,transparent)}}
 .answer+.row{margin-top:10px}
 .thinking{color:var(--muted);font-family:var(--mono);font-size:13px}
 
@@ -164,7 +166,8 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.02em;margin
 .chip.seen{border-color:var(--accent)}
 .chip.seen::after{content:"✓";position:absolute;right:10px;top:8px;color:var(--accent);font-size:14px}
 .chip.on{background:var(--accent-soft);border-color:var(--accent)}
-.chip.check{border-style:dashed;border-color:var(--branch);color:var(--branch)}
+.lib-offer{margin:4px 0 12px}.lib-offer small{display:block;font:500 11.5px/1.2 var(--mono);color:var(--branch);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.chip.lib{border-style:dashed;color:var(--muted);font-size:14px}.chip.check{border-style:dashed;border-color:var(--branch);color:var(--branch)}
 .chip.rec{animation:grow .4s both,pulse 2s .8s infinite}
 .chip small{display:block;font:500 11.5px/1.2 var(--mono);color:var(--muted);margin-top:3px}
 .guess{font-size:14px;color:var(--muted);border-left:3px solid var(--branch);padding:4px 10px;margin:4px 0 8px}
@@ -230,7 +233,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.02em;margin
 @keyframes slide{from{transform:translate(var(--sx,0),var(--sy,0))}to{transform:none}}
 .slide{animation:slide .9s ease-in-out both}
 /* v2: Kube's read of what you understand (group A sees it live; group B only at the end) */
-.grp{position:fixed;right:14px;top:12px;z-index:65;font:500 11.5px/1 var(--mono);border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:6px 10px}
+.grp{display:none;position:fixed;left:14px;top:12px;opacity:.5;z-index:65;font:500 11.5px/1 var(--mono);border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:6px 10px}
 .read{position:fixed;top:0;bottom:0;width:260px;z-index:55;background:var(--surface);border:0 solid var(--line);overflow:auto;padding:16px 14px 90px;font-size:14.5px;line-height:1.35}
 .read.l{left:0;border-right-width:1px}.read.r{right:0;border-left-width:1px}
 .read h3{font-size:15px;margin:0 0 4px}
@@ -254,9 +257,10 @@ body.reading{padding:0 260px}
 body.reading .sub{left:260px;right:260px}
 body.reading .kube{left:274px}
 body.reading .keys{right:274px}
-body.reading .grp{right:274px}
+body.reading .grp{left:274px}
 body.reading .wordcard{right:276px}
-.read-btn{position:fixed;right:14px;bottom:52px;z-index:66;border:1.5px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:999px;padding:8px 14px;font:500 14px var(--display);box-shadow:var(--shadow)}
+body.reading .read-btn{right:274px}
+.read-btn{position:fixed;right:14px;top:12px;font-size:12.5px!important;padding:6px 11px!important;opacity:.8;z-index:66;border:1.5px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:999px;padding:8px 14px;font:500 14px var(--display);box-shadow:var(--shadow)}
 .read-btn.flash{animation:pulse 1.2s 2}
 .read-strip{position:fixed;left:0;right:0;top:0;z-index:58;display:block;width:100%;text-align:left;background:var(--surface);border:0;border-bottom:2px solid var(--line);padding:8px 14px 10px;font-size:13.5px;line-height:1.3;box-shadow:var(--shadow)}
 .rs-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}.rs-h b{font-family:var(--display);font-size:15px}.rs-h span{font:500 11.5px/1.2 var(--mono);color:var(--muted)}.rs-h .rs-more{margin-left:auto;color:var(--accent)}
@@ -265,7 +269,7 @@ body.reading .wordcard{right:276px}
 .read-strip ul{list-style:none;margin:0;padding:0;display:grid;gap:3px}.read-strip li{border-left:3px solid var(--accent);padding-left:7px}.rs-cols>div:last-child li{border-color:var(--branch)}.read-strip .rs-cols li.mis{border-color:var(--wrong);color:var(--wrong)}.read-strip li.none{border:0;padding:0;color:var(--muted);font-style:italic}
 body.stripped{padding-top:var(--stripH,110px)}
 body.stripped .sub{top:var(--stripH,110px)}
-body.stripped .grp{top:calc(var(--stripH,110px) + 8px)}
+body.stripped .grp,body.stripped .read-btn{top:calc(var(--stripH,110px) + 8px)}
 .node.old{animation:none}.node.old.rec{animation:pulse 2s infinite}
 .proofnote{margin:6px 0 0;font-size:16px}
 .nextmove{border:1.5px solid var(--branch);background:var(--branch-soft);border-radius:10px;padding:8px 10px;margin:0 0 14px;font-size:14px}
@@ -354,6 +358,15 @@ mark{border-radius:4px;padding:0 3px;color:inherit;font-style:normal}
 mark.m-right{background:color-mix(in srgb,var(--accent) 30%,transparent);box-shadow:inset 0 -2px var(--accent)}
 mark.m-mixed{background:color-mix(in srgb,var(--branch) 32%,transparent);box-shadow:inset 0 -2px var(--branch)}
 mark.m-wrong{background:color-mix(in srgb,var(--wrong) 28%,transparent);box-shadow:inset 0 -2px var(--wrong)}
+/* v11: spots Kube wants to probe: dashed underline + a small "?" */
+mark.m-probe{background:transparent;box-shadow:none;border-bottom:2px dashed var(--muted);border-radius:0;padding:0 1px}
+mark.m-probe::after{content:"?";font:700 11px/1 var(--mono);vertical-align:super;margin-left:1px;color:var(--muted)}
+mark.m-probe.cleared{border-bottom-style:solid;border-bottom-color:var(--accent)}mark.m-probe.cleared::after{content:"✓";color:var(--accent)}
+.probe{margin:12px 0;padding:12px 14px;border:1.5px dashed var(--line);border-radius:14px;background:var(--surface-2);text-align:left;animation:appear .3s both}
+.probe .p-head{font:500 13px/1.4 var(--mono);color:var(--muted);margin:0 0 6px}
+.probe .p-said{font-family:var(--serif);font-size:18px;line-height:1.45;margin:6px 0}
+.probe .p-say{margin:6px 0;font-size:16px}
+.p-done{margin:4px 0 0;font:500 13px/1.4 var(--mono);color:var(--accent)}
 .legend{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 0;font:500 12px/1.4 var(--mono);color:var(--muted)}
 .r-mid .legend{justify-content:center}
 .ans-mid{font-family:var(--serif);font-size:20px;line-height:1.45;text-align:center;background:var(--surface-2);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin:4px 0 8px;animation:appear .3s both}
@@ -386,6 +399,125 @@ mark.m-wrong{background:color-mix(in srgb,var(--wrong) 28%,transparent);box-shad
 .heard .n{font:700 16px/1 var(--display);text-align:right}
 @media (max-width:560px){.heard>div{grid-template-columns:1fr 90px 40px}}
 .pic-why{font:500 11.5px/1.3 var(--mono);color:var(--muted);margin:6px 0 0}
+/* v12: the clock, the time card, and the host's problems report */
+.clock{display:none!important;position:fixed;left:50%;bottom:50px;transform:translateX(-50%);z-index:62;font:500 12.5px/1 var(--mono);color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 12px;display:flex;gap:10px;align-items:center;cursor:default}
+.clock.go{cursor:pointer;border-color:var(--accent);color:var(--ink)}.clock.go b{color:var(--accent)}
+.clock-card{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);z-index:75;width:min(440px,calc(100vw - 32px));background:var(--surface);border:2px solid var(--accent);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow,0 8px 30px rgba(0,0,0,.15))}
+.clock-card p{margin:0 0 10px;font-size:15.5px;line-height:1.4}
+.host-link{position:fixed;left:14px;bottom:12px;z-index:5;font:500 11px/1 var(--mono);color:var(--muted);background:none;border:0;opacity:.55;cursor:pointer;padding:4px}
+.host-link:hover{opacity:1;text-decoration:underline}
+body:not(.on-start) .host-link{display:none}
+.host{position:fixed;inset:0;z-index:200;background:var(--ground);overflow:auto;padding:18px 16px 60px}
+.host-in{max-width:880px;margin:0 auto}.host-top{gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.host-top input{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);min-width:0;width:220px;max-width:100%}
+.host-run{display:block;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 8px;color:var(--ink);font:inherit;cursor:pointer}
+.host-run span{display:block;color:var(--muted);font-size:13px;margin-top:3px}
+.rep h2{font-size:24px;margin:4px 0 6px}.rep h3{font-size:17px;margin:22px 0 8px}
+.rep-sum{font:700 17px/1.3 var(--display);margin:10px 0 12px}
+.rep-map{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.rep-i{border:1px solid var(--line);border-left:5px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface)}
+.rep-i.st-got{border-left-color:var(--accent)}.rep-i.st-shaky{border-left-color:var(--branch)}.rep-i.st-mixed{border-left-color:var(--wrong)}.rep-i.st-missing{border-left-color:var(--wrong);border-left-style:dashed}.rep-i.st-notreached{opacity:.7}
+.rep-h{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.rep-i .tag{font:600 11.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.04em}
+.rep-i.st-got .tag{color:var(--accent)}.rep-i.st-shaky .tag{color:var(--branch)}.rep-i.st-mixed .tag,.rep-i.st-missing .tag{color:var(--wrong)}.rep-i.st-notreached .tag{color:var(--muted)}
+.rep-i .bar{height:6px;border-radius:3px;background:var(--line);margin:8px 0 4px;overflow:hidden}.rep-i .bar i{display:block;height:100%;background:var(--accent)}
+.rep-i small{color:var(--muted);font-size:12px}.rep-i p{margin:6px 0 0;font-size:14px}.rep em,.rep-p em{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.warn{color:var(--wrong)}
+.rep-kinds .pill{margin:0 4px 6px 0;display:inline-block}
+.rep-p{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.rep-p li{display:grid;grid-template-columns:48px 1fr;gap:8px;border-left:3px solid var(--line);padding:4px 0 4px 8px;font-size:14.5px}
+.rep-p li.pk-stuck,.rep-p li.pk-idk,.rep-p li.pk-wrong,.rep-p li.pk-mixed,.rep-p li.pk-over{border-color:var(--wrong)}.rep-p li.pk-guess,.rep-p li.pk-why,.rep-p li.pk-word,.rep-p li.pk-probe,.rep-p li.pk-easy{border-color:var(--branch)}
+.rep-p .t{font:500 12px/1.6 var(--mono);color:var(--muted)}
+.rep blockquote{margin:0;padding:10px 14px;border-left:3px solid var(--accent);background:var(--surface);border-radius:0 8px 8px 0}
+.end-host{margin-top:18px;font-size:12.5px}.end-host button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+@media (max-width:560px){.clock{left:14px;right:14px;transform:none;justify-content:center;font-size:11.5px}}
+body.hosting .clock,body.hosting .grp,body.hosting .keys,body.hosting .kube{display:none}
+/* v13: what you know (bullets land one by one); the map opens from Kubernetes */
+#s-heard .talk-card{padding:28px 26px}
+.kn-h{font-size:clamp(28px,4vw,38px);margin:0 0 14px}
+.kn{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:12px}
+.kn li{display:flex;gap:14px;align-items:center;font:600 clamp(20px,2.6vw,25px)/1.25 var(--display);opacity:0;transform:translateX(-28px) scale(.96)}
+.kn li.in{animation:knIn .55s cubic-bezier(.2,.9,.25,1.25) forwards}
+.kn li i{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:20px;background:var(--accent);color:var(--accent-ink)}
+.kn li.partly i{background:var(--branch-soft);color:var(--branch);border:2px solid var(--branch)}
+.kn li.none i{background:var(--surface-2);color:var(--muted);border:2px solid var(--line)}
+.kn li small{font:500 12px/1 var(--mono);color:var(--branch);text-transform:uppercase;letter-spacing:.05em;margin-left:6px}
+@keyframes knIn{0%{opacity:0;transform:translateX(-28px) scale(.96)}60%{opacity:1}100%{opacity:1;transform:none}}
+.center .kname{display:block;font:700 clamp(22px,2.8vw,30px)/1.1 var(--display);margin-bottom:4px}
+.center b{font-size:clamp(14px,1.6vw,17px);font-weight:500;color:var(--muted)}
+@keyframes kOpen{0%{opacity:0;transform:translate(-50%,-50%) scale(.2) rotate(-25deg)}60%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}100%{transform:translate(-50%,-50%) scale(1)}}
+@keyframes branch{from{left:50%;top:50%;opacity:0;transform:translate(-50%,-50%) scale(.25)}}
+@keyframes ropeIn{from{opacity:0}to{opacity:.5}}
+.map.intro .center{animation:kOpen .9s cubic-bezier(.2,.9,.25,1.1) both}
+.map.intro .center svg{animation:spin 1.6s cubic-bezier(.2,.8,.2,1) both}
+.map.intro .node{animation:branch .6s cubic-bezier(.2,.9,.25,1.1) both}
+.map.intro .node.rec{animation:branch .6s cubic-bezier(.2,.9,.25,1.1) both,pulse 2s 4s infinite}
+.map.intro .rope{animation:ropeIn .4s both}
+.map.intro .chain,.map.intro .more-hint{animation:appear .5s 3s both}
+@media (max-width:700px){.map.intro .center{animation:grow .7s both}.map.intro .node{animation:grow .5s both}}
+/* v14: answers light up a piece at a time; follow-up bubbles; mastery */
+.rv{font-family:var(--serif);font-size:20px;line-height:1.6;background:var(--surface-2);border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;margin:4px 0 8px;animation:appear .3s both}
+.msg.you .rv{background:none;border:0;padding:0;margin:0;font-size:inherit;line-height:1.5}
+.rv mark{transition:background-color .45s,box-shadow .45s}
+.rv mark.rv-pend{background:transparent!important;box-shadow:none!important;border-bottom-color:transparent!important}
+.rv mark.rv-pend::after{opacity:0}
+@keyframes rvPop{0%{transform:scale(1)}40%{transform:scale(1.12)}100%{transform:scale(1)}}
+.rv mark.rv-in{display:inline-block;animation:rvPop .45s ease-out}
+.rv mark.m-right.rv-in{animation:rvPop .45s ease-out,greenGlow 1.1s ease-out}
+@keyframes greenGlow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 60%,transparent),inset 0 -2px var(--accent)}100%{box-shadow:0 0 0 10px transparent,inset 0 -2px var(--accent)}}
+.rv mark.rv-ask{background:color-mix(in srgb,var(--branch) 18%,transparent);border-bottom:2px dashed var(--branch);box-shadow:none}
+.bub{position:relative;margin:14px 0 10px;background:var(--surface);border:2px solid var(--branch);border-radius:14px;padding:10px 12px;box-shadow:var(--shadow);transform-origin:var(--ax,40px) -12px;animation:bubIn .4s cubic-bezier(.2,.9,.25,1.2) both}
+.bub::before{content:"";position:absolute;top:-10px;left:calc(var(--ax,40px) - 9px);width:16px;height:16px;background:var(--surface);border-left:2px solid var(--branch);border-top:2px solid var(--branch);transform:rotate(45deg)}
+@keyframes bubIn{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+.bub.bub-out{animation:appear .25s reverse both}
+.bub .bq{margin:0 0 8px;font:500 18px/1.3 var(--display)}.bub .bq.small{font-size:14px;color:var(--muted);margin-bottom:4px}
+.bub .answer textarea{min-height:44px;font-size:16px}.bub .btn{font-size:15px;padding:7px 14px}.bub .row{margin-top:8px}
+.bub.bub-done{border-color:var(--line)}.bub.bub-done::before{border-color:var(--line)}
+.b-said{margin:0 0 4px;font-size:16px}.b-res{margin:0;font:600 15px/1.35 var(--display)}.b-res.ok{color:var(--accent)}.b-res.half{color:var(--branch)}
+.seq{animation:appear .4s both}
+#check-fb>*{animation:appear .4s both}#check-fb>*:nth-child(2){animation-delay:.45s}#check-fb>*:nth-child(3){animation-delay:.9s}#check-fb>*:nth-child(n+4){animation-delay:1.2s}
+#check-box>*{animation:appear .4s 1.2s both}#check-box>[data-form]{animation:none}
+.mastery{position:fixed;right:132px;top:12px;z-index:66;display:flex;align-items:center;gap:8px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:5px 12px;font:500 12px/1 var(--mono);color:var(--muted)}
+.mastery b{font:700 15px/1 var(--display);color:var(--accent);min-width:34px}
+.m-bar{display:block;width:70px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.m-bar i{display:block;height:100%;width:0;background:var(--accent);transition:width 1s cubic-bezier(.2,.8,.2,1)}
+@keyframes mBump{0%{transform:scale(1)}30%{transform:scale(1.18)}100%{transform:scale(1)}}
+@keyframes mGlow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 70%,transparent)}100%{box-shadow:0 0 0 16px transparent}}
+.mastery.bump{animation:mBump .6s ease-out,mGlow 1.2s ease-out;border-color:var(--accent)}.mastery.glow{animation:mGlow 1.2s ease-out;border-color:var(--accent)}
+.m-plus{position:absolute;right:10px;top:100%;font:700 15px/1 var(--display);color:var(--accent);animation:mPlus 1.4s ease-out forwards;pointer-events:none}
+@keyframes mPlus{0%{opacity:0;transform:translateY(-4px)}20%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+body.stripped .mastery{top:calc(var(--stripH,110px) + 8px)}body.reading .mastery{right:392px}
+body.hosting .mastery{display:none}
+@media (max-width:560px){.mastery{right:auto;left:14px}.m-bar{width:44px}}
+/* v15: a picture instead of another question */
+/* v18: side notes and the graph view */
+.note-pop{position:absolute;z-index:60;font:500 15px/1.35 var(--display);color:var(--ink);background:var(--surface);border:1.5px solid var(--branch);border-radius:12px;padding:8px 11px;box-shadow:var(--shadow);pointer-events:none}
+.note-pop.nk-wrong{border-color:var(--wrong)}
+.note-pop.ns{transform:translateY(-50%);transform-origin:-14px 50%;animation:noteSide .38s cubic-bezier(.2,.9,.25,1.2) both}
+.note-pop.ns::before{content:"";position:absolute;left:-8px;top:calc(50% - 7px);width:12px;height:12px;background:var(--surface);border-left:1.5px solid;border-bottom:1.5px solid;border-color:inherit;transform:rotate(45deg)}
+.note-pop.nb{transform-origin:var(--nx,20px) -10px;animation:noteDown .38s cubic-bezier(.2,.9,.25,1.2) both}
+.note-pop.nb::before{content:"";position:absolute;top:-8px;left:calc(var(--nx,20px) - 6px);width:12px;height:12px;background:var(--surface);border-left:1.5px solid;border-top:1.5px solid;border-color:inherit;transform:rotate(45deg)}
+.note-pop.ns.note-out{animation:noteSideOut .36s ease-in both}.note-pop.nb.note-out{animation:noteDownOut .36s ease-in both}
+@keyframes noteSide{from{opacity:0;transform:translate(-14px,-50%) scale(.3)}to{opacity:1;transform:translate(0,-50%) scale(1)}}
+@keyframes noteSideOut{to{opacity:0;transform:translate(-18px,-50%) scale(.2)}}
+@keyframes noteDown{from{opacity:0;transform:translateY(-8px) scale(.3)}to{opacity:1;transform:none}}
+@keyframes noteDownOut{to{opacity:0;transform:translateY(-10px) scale(.2)}}
+mark.noted{cursor:help;position:relative}
+mark.noted::before{content:"";position:absolute;right:-3px;top:-3px;width:7px;height:7px;border-radius:50%;background:var(--branch);animation:appear .3s both}
+mark.m-wrong.noted::before{background:var(--wrong)}
+.gv{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:64px;align-items:start}
+.gv>.gv-l{position:sticky;top:70px;z-index:1}
+.gv>.gv-r{display:flex;flex-direction:column;gap:14px;min-width:0;padding-top:4px;z-index:1}
+.gv>.gv-r>.bub,.gv>.gv-r>.breather{margin:0}
+.gv .bub{transform-origin:-30px 26px}
+.gv .bub::before{display:none}
+.gv-q{font:500 14px/1.35 var(--display);color:var(--muted);margin:0 0 6px}
+.gv-wire{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:0}
+.gv-wire path{fill:none;stroke:var(--branch);stroke-width:2;stroke-dasharray:6 5;animation:wireIn .5s ease-out both}
+.gv-wire path.done{stroke:var(--line);stroke-dasharray:none}
+.gv-wire circle{fill:var(--branch)}
+@keyframes wireIn{from{opacity:0}to{opacity:1}}
+.breather{margin:12px 0 6px;padding:12px;border-radius:14px;background:var(--surface-2);border:1.5px solid var(--line);animation:grow .45s both}
+.breather .pic{border-radius:10px;overflow:hidden;background:var(--surface)}.breather .pic svg{display:block;width:100%;height:auto;max-height:34vh}
+.breather .line{margin-top:8px}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
 </style>
 </head>
@@ -396,11 +528,13 @@ mark.m-wrong{background:color-mix(in srgb,var(--wrong) 28%,transparent);box-shad
     <div class="face" id="start-face"></div>
     <p class="eyebrow" style="margin-top:14px">Kubernetes · part 1</p>
     <h1>Why Kubernetes exists</h1>
-    <div class="meta"><span class="pill">6 ideas</span><span class="pill">about 10 min</span><span class="pill">no score</span></div>
+    <div class="meta"><span class="pill">6 ideas</span><span class="pill" id="len-pill">about 10 min</span><span class="pill">no score</span></div>
     <p style="font-family:var(--display);font-size:19px;margin:0 0 12px">First: how much do you already know about this?</p>
     <div class="row" style="justify-content:center" id="pre-self"><button class="btn ghost" data-k data-pre="0">Nothing</button><button class="btn ghost" data-k data-pre="1" data-rec>A little</button><button class="btn ghost" data-k data-pre="2">A fair bit</button><button class="btn ghost" data-k data-pre="3">A lot</button></div>
   </div>
 </section>
+
+<button class="host-link" id="host-link" title="For the person running the test">Host: past runs · v20</button>
 
 <section class="screen talk" id="s-keys" hidden>
   <div class="talk-card">
@@ -449,7 +583,11 @@ mark.m-wrong{background:color-mix(in srgb,var(--wrong) 28%,transparent);box-shad
 <button class="read-strip" id="read-strip" hidden></button>
 <div class="read-pop" id="read-pop" hidden></div>
 <button class="grp" id="grp" title="Experiment group (click to switch while testing)"></button>
-<div class="keys" id="keys"><kbd>←</kbd><kbd>↑</kbd><kbd>→</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> choose</div>
+<button class="clock" id="clock" hidden></button>
+<div class="mastery" id="mastery" hidden title="Kube's read of how well you could explain it"><span>Mastery</span><b id="m-n">0%</b><i class="m-bar"><i id="m-fill"></i></i></div>
+<div class="clock-card" id="clock-card" hidden></div>
+<div class="host" id="host" hidden></div>
+<div class="keys" id="keys"><kbd>←</kbd><kbd>↑</kbd><kbd>→</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> choose<span id="keys-mic"></span></div>
 
 <script>
 "use strict";
@@ -495,46 +633,47 @@ async function askClaude(prompt) {
 const IDEAS = [
   { id: 1, q: "What goes wrong when your app runs on one server?", short: "One server",
     kw: /crash|down|die|dies|fail|outage|overload|traffic|slow|night|wake|offline|break/i,
-    teach: "Servers crash and traffic spikes at any hour. Done by hand, a person has to notice and fix it.",
+    teach: "Servers crash and traffic spikes at any hour. Without help, a person has to notice and fix it.",
     subs: [
       { q: "Crash the server", tag: "try it", key: true, pic: "crash", sim: "crash", lines: ["Nobody fixes it until a person wakes up.", "That's hours of a dead shop, every time."] },
       { q: "What if traffic doubles?", key: true, pic: "traffic", lines: ["One server can only take so much.", "Someone has to add servers, by hand, fast."] },
+      { q: "Why not just buy one huge server?", pic: "big", lines: ["A huge server is still one machine: if it dies, everything dies.", "And even the biggest one has a ceiling. Many small machines can keep growing, and share the risk."] },
       { q: "What's a server, exactly?", pic: "server", word: "server", lines: ["A computer that runs your app so others can reach it."] } ],
     check: { q: "Your shop's server is fine, but on sale day traffic triples. What goes wrong, and who has to fix it?", hint: "Think about what one server does with 3× the visitors, and who notices.", ok: (t) => /slow|crash|down|overload|too many|can'?t (handle|keep)|fail|break|struggl/i.test(t) && /person|someone|me\b|i\b|you\b|engineer|team|admin|by hand|manual|wake|human|people|developer|dev/i.test(t) } },
   { id: 2, q: "What's a container?", short: "Containers",
     kw: /container|docker|package|packag|image|bundle/i,
     teach: "A container packs the app with everything it needs, so it runs the same on any machine.",
     subs: [
-      { q: "Why does it work on my laptop but not the server?", key: true, pic: "laptop", lines: ["Your app needs the right tools around it.", "Another machine has different tools, so the app breaks."] },
+      { q: "Why does an app work on a laptop but break on a server?", key: true, pic: "laptop", lines: ["Your app needs the right tools around it.", "Another machine has different tools, so the app breaks."] },
       { q: "What goes in a container?", key: true, pic: "pack", word: "container", lines: ["Pack the app with everything it needs.", "Like a shipping container: any ship can carry it."] },
-      { q: "Who builds containers?", pic: "docker", word: "docker", lines: ["A tool called Docker packs them and runs them."] } ],
+      { q: "What tool packs apps into containers?", pic: "docker", word: "docker", lines: ["A tool called Docker packs them and runs them."] } ],
     check: { q: "A teammate's app runs on their laptop but crashes on the server. How would a container fix that?", hint: "What would travel with the app if it were packed in a box?", ok: (t) => /pack|bundle|everything|same|tool|librar|depend|inside|include|environment|with it|together/i.test(t) } },
-  { id: 3, q: "Why so many containers?", short: "Lots of containers",
+  { id: 3, q: "Why would a big app run as many small containers, not one?", short: "Lots of containers",
     kw: /microservice|split|pieces|copies|copy|replica|instances|multiple servers|many servers|several servers|lots of servers/i,
     teach: "Big apps are split into small pieces, each piece runs as several copies, so there are hundreds of containers.",
     subs: [
       { q: "Why split an app into pieces?", key: true, pic: "split", word: "microservice", lines: ["Big apps are split into small pieces.", "Each piece is its own container, so a team can change one without breaking the rest."] },
       { q: "Why run copies of each piece?", key: true, pic: "copies", word: "copy", lines: ["Copies share the visitors.", "If one dies, the others keep going."] },
-      { q: "Where do they all run?", pic: "spread", lines: ["On many machines at once."] } ],
-    check: { q: "Your shop has 5 pieces, and each runs 4 copies. How many containers is that to look after?", hint: "Every copy of every piece is its own container.", ok: (t) => /\b20\b|twenty/i.test(t) } },
-  { id: 4, q: "Why is it too much by hand?", short: "Too much by hand",
+      { q: "Where do all those containers run?", pic: "spread", lines: ["On many machines at once."] } ],
+    check: { q: "Your shop's app is split into 5 pieces, and each piece runs 4 copies. How many containers is that to look after?", hint: "Every copy of every piece is its own container.", ok: (t) => /\b20\b|twenty/i.test(t) } },
+  { id: 4, q: "Why can't a person look after hundreds of containers by hand?", short: "Too much by hand",
     kw: /scale|scaling|autoscal|load balanc|by hand|manual|update|roll ?out|deploy|monitor|restart|too many|keep track/i,
     teach: "Restarting, adding copies, updating and placing hundreds of containers, day and night, is more than people can keep up with.",
     subs: [
-      { q: "What jobs does someone have to do?", key: true, pic: "jobs", lines: ["Restart whatever crashes.", "Add copies when it's busy, remove them when it's quiet.", "Update without going down.", "Pick which machine runs what."] },
-      { q: "What happens with 300 containers?", key: true, pic: "grid", lines: ["Something is always breaking.", "No person can watch 300 things all night."] },
-      { q: "What are nodes and clusters?", pic: "fleet", word: "node", word2: "cluster", lines: ["Each machine is a node, like one ship.", "A group of nodes run as one is a cluster, like a fleet."] } ],
-    check: { q: "Traffic triples at midnight on sale night. What has to happen first, and why can't one person keep up?", hint: "Think about the four jobs, and how many containers there are.", ok: (t) => /add|more|copies|scale|servers|machines|containers/i.test(t) && nWords(t) >= 6 } },
-  { id: 5, q: "So what is Kubernetes?", short: "What Kubernetes is",
+      { q: "What does someone have to do to keep them running?", key: true, pic: "jobs", lines: ["Restart whatever crashes.", "Add copies when it's busy, remove them when it's quiet.", "Update without going down.", "Pick which machine runs what."] },
+      { q: "What if there are 300 containers?", key: true, pic: "grid", lines: ["Something is always breaking.", "No person can watch 300 things all night."] },
+      { q: "What are nodes and clusters?", pic: "fleet", word: "node", word2: "cluster", lines: ["Each machine is a node, like one ship.", "A group of nodes run together as one is a cluster, like a fleet."] } ],
+    check: { q: "It's midnight on sale night and traffic triples. What needs to happen, and why is that hard for one person?", hint: "Think about the four jobs, and how many containers there are.", ok: (t) => /add|more|copies|scale|servers|machines|containers/i.test(t) && nWords(t) >= 6 } },
+  { id: 5, q: "What does Kubernetes actually do?", short: "What Kubernetes is",
     kw: /kubernetes|k8s|orchestrat|desired|automat|declar|manage/i,
     teach: "Kubernetes runs your containers across many machines. You give it the goal, and it keeps checking and fixing the difference.",
     subs: [
       { q: "Do you tell it the steps, or the goal?", key: true, pic: "thermo", word: "desired", lines: ["You tell it the goal: “3 copies of the cart.”", "It works out the steps itself, like a thermostat."] },
-      { q: "Who keeps checking?", key: true, pic: "loop", word: "kubernetes", lines: ["Kubernetes checks, all the time.", "Want ≠ have? It fixes the difference."] },
+      { q: "Who checks that it stays that way?", key: true, pic: "loop", word: "kubernetes", lines: ["Kubernetes checks, all the time.", "Want ≠ have? It fixes the difference."] },
       { q: "What's a Pod?", pic: "pod", word: "pod", lines: ["Kubernetes wraps each container in a Pod.", "One Pod = one running copy. It's the smallest thing Kubernetes runs."] },
       { q: "Why the name?", pic: "wheel", lines: ["Kubernetes is Greek for helmsman: the one who steers the ship."] } ],
-    check: { q: "You want 3 copies of the payment piece, always. What do you tell Kubernetes, and what does it do if one vanishes?", hint: "Do you give it steps, or the result you want? And who notices the missing one?", ok: (t) => /\b3\b|three|copies|want|goal|result/i.test(t) && /start|new|replace|restart|another|bring|creat|spin|add|make/i.test(t) } },
-  { id: 6, q: "What happens now when a server dies?", short: "It heals itself",
+    check: { q: "You want 3 copies of the payment piece, always. What do you tell Kubernetes, and what does it do if one stops?", hint: "Do you give it steps, or the result you want? And who notices the missing one?", ok: (t) => /\b3\b|three|copies|want|goal|result/i.test(t) && /start|new|replace|restart|another|bring|creat|spin|add|make/i.test(t) } },
+  { id: 6, q: "With Kubernetes, what happens when a server dies?", short: "It heals itself",
     kw: /restart|self.?heal|heal|failover|another server|other server|another machine|take over|automatically|recover/i,
     teach: "Kubernetes notices the dead machine and starts the app on a healthy one. Nobody wakes up.",
     subs: [
@@ -578,17 +717,252 @@ function mcShow(box, set, onPick, onBack) {
 function markAnswer(text, marks) {
   const t = String(text), lo = t.toLowerCase(), R = [];
   (Array.isArray(marks) ? marks : []).forEach((m) => {
-    const k = m && { right: "right", mixed: "mixed", wrong: "wrong" }[m.kind]; if (!k || !m.text) return;
+    const k = m && { right: "right", mixed: "mixed", wrong: "wrong", probe: "probe" }[m.kind]; if (!k || !m.text) return;
     const i = lo.indexOf(String(m.text).toLowerCase()); if (i < 0) return; const e = i + String(m.text).length;
-    if (!R.some((r) => i < r.e && e > r.s)) R.push({ s: i, e, k });
+    if (!R.some((r) => i < r.e && e > r.s)) R.push({ s: i, e, k, m });
   });
   R.sort((a, b) => a.s - b.s); let o = "", p = 0;
-  R.forEach((r) => { o += esc(t.slice(p, r.s)) + `<mark class="m-${r.k}">${esc(t.slice(r.s, r.e))}</mark>`; p = r.e; });
+  R.forEach((r) => { o += esc(t.slice(p, r.s)) + `<mark class="m-${r.k}${r.k === "probe" && r.m.cleared ? " cleared" : ""}"${r.m.note && r.k !== "right" && r.k !== "probe" ? ` data-note="${esc(String(r.m.note).slice(0, 160))}"` : ""}>${esc(t.slice(r.s, r.e))}</mark>`; p = r.e; });
   return o + esc(t.slice(p));
 }
 const legend = (marks) => { const ks = new Set((marks || []).map((m) => m && m.kind)); return ks.size ? `<p class="legend">${[["right", "right"], ["mixed", "mixed up"], ["wrong", "wrong"]].filter(([k]) => ks.has(k)).map(([k, l]) => `<mark class="m-${k}">${l}</mark>`).join("")}</p>` : ""; };
 function wordMarks(x, t) { const out = [], re = new RegExp(x.kw.source, "gi"); let m; while ((m = re.exec(t)) && out.length < 4) out.push({ text: m[0], kind: "right" }); return out; }
 const MARKS_RULE = `"marks": up to 4 short exact phrases copied from their answer (2-8 words each, exact spelling), each "right" (correct), "mixed" (a misconception or half-truth) or "wrong" (simply incorrect), each with a "note": max 9 words saying why`;
+// v11 (Aneesh, Oct 30): like the gap chat, when someone answers, Kube marks the spots in their own words it wants to know more
+// about (vague, unsure, mixed up) and asks a follow-up built on those words. Offered, never forced: Skip is always there,
+// and when energy is low it starts folded behind one button.
+const CLEAR = `Write every question like a friendly teacher talking to a beginner: one plain, complete question that makes sense on its own, everyday words, no jargon they haven't seen, never quote their words back in quote marks, max 14 words. Read it back once: if a beginner would ask "what do you mean?", rewrite it`;
+const PROBE_RULE = `"probes": 0-2 spots in their answer worth probing further, each {"text": "exact phrase copied from their answer, 2-8 words", "kind": "vague|unsure|mixup", "ask": "your follow-up question, built on what they meant; where you can, apply it to a new situation; never give the answer away"}. ${CLEAR}. Vague = hand-wavy ("it manages stuff"); unsure = hedging or guessing; mixup = two things confused. Leave clear, correct, complete parts alone, and return [] when there is nothing worth asking`;
+const PROBE_MAX = 2; // follow-ups per answer
+// v18 (Aneesh, Nov 1): "it keeps asking the same question right after I answered it." Kube now remembers every follow-up
+// it asked on an idea and everything the learner said there; prompts see both, and a near-duplicate follow-up is dropped.
+const CW = (s) => new Set(String(s).toLowerCase().match(/[a-z]{4,}/g) || []);
+function similarAsk(a, b) { const A = CW(a), B = CW(b); if (!A.size || !B.size) return false; let n = 0; A.forEach((w) => { if (B.has(w)) n++; }); return n / Math.min(A.size, B.size) >= 0.6; }
+const askedBefore = (id, ask) => !!id && ((S.askedP || {})[id] || []).some((q) => similarAsk(q, ask));
+function noteAsked(id, ask) { if (!id || !ask) return; S.askedP = S.askedP || {}; (S.askedP[id] = S.askedP[id] || []).push(String(ask)); }
+function ideaSaid(id) {
+  return S.ev.filter((e) => e.idea === id && ["guess", "check", "why", "probe"].includes(e.where) && !e.idk && e.a).slice(-6).map((e) => `- Asked: ${e.q} | They said: ${e.a}`).join("\n");
+}
+function noRepeat(id = S.sub && S.sub.id) {
+  if (!id) return "";
+  const said = ideaSaid(id), asked = ((S.askedP || {})[id] || []).slice(-8);
+  return `${said ? `\nWhat they've already said on this idea (it counts; never ask them for something they've already explained):\n${said}` : ""}${asked.length ? `\nFollow-ups already asked on this idea (never ask these again or anything close to them): ${asked.map((a) => `"${a}"`).join("; ")}` : ""}`;
+}
+const P_KIND = { vague: "Say more about", unsure: "You sounded unsure about", mixup: "Kube wants to check" };
+const cleanProbes = (ps, text) => (Array.isArray(ps) ? ps : []).filter((p) => p && p.text && p.ask && String(text).toLowerCase().includes(String(p.text).toLowerCase())).slice(0, 2).map((p) => ({ text: String(p.text), kind: P_KIND[p.kind] ? p.kind : "vague", ask: String(p.ask).slice(0, 160), cleared: false }));
+const probeMarks = (ps) => (ps || []).map((p) => ({ text: p.text, kind: "probe", cleared: p.cleared }));
+// ctx: { where, idea (id or null), q, text, teach, probes, rounds, done } is kept on the answer so it survives re-renders.
+// host = an empty <div class="probes"> placed above the flow's own buttons; each follow-up adds one .probe box to it.
+const nextProbe = (ctx) => ctx.probes.find((q) => {
+  if (q.skipped || q.reply != null) return false;
+  if (!q.offered && askedBefore(ctx.idea, q.ask)) { q.skipped = q.dup = true; log("probe-dup", { idea: ctx.idea, ask: q.ask }); return false; }
+  return true;
+});
+function runProbes(host, ctx, opts = {}) {
+  if (!host || !ctx || ctx.done) return;
+  host.querySelectorAll(".probe.p-ans").forEach((e) => e.remove()); // re-render: drop a box left half-answered
+  ctx.probes.filter((q) => q.reply != null && !host.querySelector(`[data-pid="${ctx.probes.indexOf(q)}"]`)).forEach((q) => host.append(probeDoneEl(ctx, q)));
+  const p = nextProbe(ctx);
+  if (!p || (ctx.rounds || 0) >= PROBE_MAX) { ctx.done = true; return; }
+  const el = document.createElement("div"); el.className = "probe p-ans"; host.append(el);
+  const stop = () => { ctx.done = true; log("probe-skip", { where: ctx.where, idea: ctx.idea }); choice("probe", -1); el.remove(); if (opts.onDone) opts.onDone(); };
+  const ask = () => {
+    if (!p.offered) { p.offered = true; noteAsked(ctx.idea, p.ask); }
+    el.innerHTML = `<p class="p-head">${esc(P_KIND[p.kind])} <mark class="m-probe">${esc(clip(p.text, 40))}</mark></p><div class="msg kube-m" style="max-width:100%;margin:0 0 10px">${esc(p.ask)}</div>${answerBox("probe", "A few words is plenty…", `<button class="btn ghost" data-k data-pskip>Skip</button>`)}`;
+    el.querySelector("[data-pskip]").addEventListener("click", () => { p.skipped = true; stop(); });
+    wireAnswer(el, (t, idk) => probeAnswer(host, el, ctx, p, t, idk, opts));
+  };
+  log("probe-offer", { where: ctx.where, idea: ctx.idea, kind: p.kind });
+  if (pace() === "low" && !ctx.rounds) { // low energy: ask first
+    el.innerHTML = `<p class="p-head">Kube has a follow-up about <mark class="m-probe">${esc(clip(p.text, 40))}</mark>. Optional.</p><div class="row"><button class="btn ghost" data-k data-pyes>Hear it</button><button class="btn ghost" data-k data-pskip>No thanks</button></div>`;
+    el.querySelector("[data-pyes]").addEventListener("click", () => { choice("probe", 1); ask(); setTimeout(() => ring(el.querySelector("textarea")), 40); });
+    el.querySelector("[data-pskip]").addEventListener("click", () => { p.skipped = true; stop(); });
+  } else ask();
+}
+function probeDoneEl(ctx, p) {
+  const el = document.createElement("div"); el.className = "probe"; el.dataset.pid = ctx.probes.indexOf(p);
+  el.innerHTML = `<p class="p-head">About <mark class="m-probe${p.cleared ? " cleared" : ""}">${esc(clip(p.text, 40))}</mark></p>${p.reply ? `<div class="p-said">${markAnswer(p.reply, [...(p.marks || []), ...probeMarks(p.nextP ? [p.nextP] : [])])}</div>` : ""}
+    <p class="verdict ${p.cleared ? "ok" : p.verdict === "partly" ? "half" : "no"}" style="font-size:17px">${p.cleared ? "✓ That clears it up" : p.verdict === "partly" ? "Getting there" : "Not quite"}</p>${p.say ? `<p class="p-say">${esc(p.say)}</p>` : ""}`;
+  return el;
+}
+async function probeAnswer(host, el, ctx, p, t, idk, opts) {
+  const box = el.querySelector("[data-form]"); if (box) box.innerHTML = `<p class="thinking">Kube is reading…</p>`;
+  await probeGrade(ctx, p, t, idk);
+  el.replaceWith(probeDoneEl(ctx, p));
+  if (p.cleared) document.querySelectorAll("mark.m-probe").forEach((m) => { if (m.textContent.toLowerCase() === p.text.toLowerCase()) m.classList.add("cleared"); });
+  if (nextProbe(ctx) && ctx.rounds < PROBE_MAX) return runProbes(host, ctx, opts);
+  ctx.done = true; host.insertAdjacentHTML("beforeend", `<p class="p-done">${ctx.probes.every((q) => q.cleared) ? "✓ All cleared up." : "Good. Carry on when you're ready."}</p>`);
+  if (opts.onDone) opts.onDone();
+}
+async function probeGrade(ctx, p, t, idk) {
+  ctx.rounds = (ctx.rounds || 0) + 1;
+  const src = p.from || { q: ctx.q, text: ctx.text };
+  let r = idk ? null : await askClaude(`You are Kube, a friendly tutor helping a beginner understand why Kubernetes exists.
+Earlier question: "${src.q}"
+Their answer: """${src.text}"""
+You marked "${p.text}" in it and asked a follow-up: "${p.ask}"
+Their reply: """${t}"""${ctx.idea ? noRepeat(ctx.idea) : ""}
+${ctx.teach ? `The idea it's about: ${ctx.teach}` : `The six ideas:\n${IDEAS.map((x) => `${x.id}: ${x.teach}`).join("\n")}`}
+Judge the reply: "clear" (it clears up that spot in their own words), "partly", or "no". Be fair to rough wording and speech-to-text slips.
+Judge it together with what they said before: if they point out they already said it and they did, or their earlier words already cover it, that is "clear". Never call something right "not quite", and never ask for what they've already given.
+Also ${MARKS_RULE}.
+${ctx.rounds < PROBE_MAX ? `If the reply itself has a spot worth asking about, give one "next" probe {"text": "exact phrase from the reply, 2-8 words", "kind": "vague|unsure|mixup", "ask": "a follow-up question. ${CLEAR}"}; else null.` : `"next" must be null.`}
+Reply JSON only: {"verdict": "clear|partly|no", "marks": [{"text": "exact phrase", "kind": "right", "note": "why"}], "say": "max 20 words, warm, building on their words; if not clear, give the missing piece in one plain sentence", "next": null}`);
+  if (!r || !r.verdict) r = idk ? { verdict: "no", say: "That's fine. The map has a card on it." } : { verdict: "partly", say: "" };
+  Object.assign(p, { reply: idk ? "" : t, verdict: r.verdict, cleared: r.verdict === "clear", say: String(r.say || ""), marks: Array.isArray(r.marks) ? r.marks.slice(0, 4) : [] });
+  log("probe", { where: ctx.where, idea: ctx.idea, verdict: r.verdict, idk }); ev({ where: "probe", idea: ctx.idea || undefined, q: p.ask, a: idk ? "" : t, idk, verdict: r.verdict, rights: (Array.isArray(r.marks) ? r.marks : []).filter((m) => m && m.kind === "right").length }); updateRead("probe");
+  const nx = r.next && !idk && ctx.rounds < PROBE_MAX ? cleanProbes([r.next], t)[0] : null;
+  if (nx) { nx.from = { q: p.ask, text: t }; p.nextP = nx; ctx.probes.splice(ctx.probes.indexOf(p) + 1, 0, nx); } // dig into the reply before moving on
+}
+// ---------- v14 (Aneesh, Nov 1): feedback a piece at a time ----------
+// The answer appears, then each phrase lights up one by one (green right, yellow mixed up, red wrong).
+// Then, for a spot Kube wants to dig into, a bubble comes out of that phrase with the question and its own small answer box.
+const RV_ORDER = { right: 0, mixed: 1, wrong: 2 };
+// v15 (Aneesh, Nov 1): too much questioning at once. Kube counts typed answers in a row (S.qStreak) and misses on the
+// same idea. After 3 in a row, or when energy is low, a picture from the library replaces the next follow-up;
+// after 3 misses on one idea Kube stops digging and offers another topic; multiple choice comes in now and then.
+// v17 (Aneesh, Nov 1): decide by PROGRESS, not by counting. Each graded answer on an idea either moved forward
+// (more right than their last answer there) or stayed flat (I don't know, wrong, or no better than last time).
+// Moved: keep asking. Flat once: give one piece (a picture or line), then ask. Flat twice: teach it, then check.
+// Flat three times: offer another topic. Answers getting shorter = tired: make it lighter (multiple choice).
+const VRANK = { right: 2, clear: 2, explains: 2, "picked-right": 2, partly: 1, mixed: 1 };
+function momentum(e) {
+  if (!e.idea || !["probe", "guess", "check", "why"].includes(e.where)) return;
+  S.flat = S.flat || {}; S.mom = S.mom || {};
+  const rank = e.idk ? 0 : VRANK[e.verdict] || 0, rights = e.rights || 0, prev = S.mom[e.idea];
+  const moved = rank === 2 || (rank === 1 && (!prev || prev.rank < 1 || rights > prev.rights || nWords(e.a) >= 1.5 * (prev.words || 99)));
+  S.flat[e.idea] = moved ? 0 : (S.flat[e.idea] || 0) + 1; S.mom[e.idea] = { rank, rights, words: nWords(e.a) };
+  e.moved = moved; log(moved ? "moved" : "flat", { idea: e.idea, where: e.where, flat: S.flat[e.idea] });
+}
+const flatOn = (id) => (S.flat && S.flat[id]) || 0;
+const missesOn = flatOn;
+const circling = (id) => !!id && flatOn(id) >= 2;
+const stuck = (id) => !!id && flatOn(id) >= 3;
+function shrinking() {
+  const a = S.sig.answers.filter((x) => !x.idk).slice(-3).map((x) => x.words);
+  return a.length === 3 && a[0] > a[1] && a[1] > a[2] && a[2] <= 5;
+}
+const tired = () => pace() === "low" || shrinking();
+const wantMC = () => !!S.sub && !S.sub.forceType && tired();
+function breather(host, id, why) {
+  const x = IDEAS[id - 1]; if (!x || !S.sub) return false;
+  const o = libOrder(), pk = S.sub.peeked = S.sub.peeked || new Set(), i = o.find((k) => !S.sub.seen.has(k) && !pk.has(k) && x.subs[k].pic && !x.subs[k].sim) ?? o.find((k) => !S.sub.seen.has(k) && x.subs[k].pic && !x.subs[k].sim) ?? o.find((k) => x.subs[k].pic && !x.subs[k].sim);
+  if (i == null) return false;
+  const c = x.subs[i]; pull(i, "breather"); pk.add(i); // v20: a picture in passing doesn't tick the side question S.qStreak = 0; log("breather", { id, i, why });
+  sideOf(host).insertAdjacentHTML("beforeend", `<div class="breather"><p class="eyebrow">${why === "circling" ? "Let's look at it instead" : why === "piece" ? "This might help" : "A picture, for a change"}</p><div class="pic">${PIC[c.pic](c.pic === "jobs" ? 4 : undefined)}</div><p class="line">${esc(c.lines[0])}</p></div>`);
+  const br = sideOf(host).lastElementChild, a = host.querySelector(".rv mark.m-mixed, .rv mark.m-wrong, .rv mark.m-probe, .rv mark");
+  if (br && a) wireTo(host, a, br);
+  return true;
+}
+// v18 (Aneesh): a graph, not a linear chat. On a wide screen the question and their answer stay on the left, and each
+// follow-up branches out to the right on a line drawn from the phrase it is about.
+const sideOf = (host) => (host && host.querySelector(":scope > .gv-r")) || host;
+function drawWires(host) {
+  const svg = host && host.querySelector(":scope > .gv-wire"); if (!svg) return;
+  const h = host.getBoundingClientRect();
+  svg.innerHTML = (host._w || []).filter(([a, b]) => a.isConnected && b.isConnected).map(([a, b]) => {
+    const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
+    const box = a.closest(".rv, .bub") || a, x1 = box.getBoundingClientRect().right - h.left, y1 = ra.top - h.top + ra.height / 2, x2 = rb.left - h.left, y2 = rb.top - h.top + 26, mx = (x1 + x2) / 2;
+    return `<path class="${b.classList.contains("bub-done") || b.classList.contains("breather") ? "done" : ""}" d="M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}"/><circle cx="${x1}" cy="${y1}" r="3.5"/>`;
+  }).join("");
+}
+function wireTo(host, a, b) {
+  if (!host || !host.classList.contains("gv") || !a || !b) return;
+  (host._w = host._w || []).push([a, b]); drawWires(host);
+  if (!host._ro && window.ResizeObserver) { host._ro = new ResizeObserver(() => drawWires(host)); host._ro.observe(host); host.addEventListener("animationend", () => drawWires(host)); window.addEventListener("scroll", () => drawWires(host), { passive: true }); }
+}
+function revealAnswer(host, text, marks, ctx, onDone, q) {
+  const ms = (Array.isArray(marks) ? marks : []).filter((m) => m && m.text && RV_ORDER[m.kind] != null);
+  const ps = ctx && ctx.probes ? ctx.probes : [];
+  q = q || (ctx && ctx.q); const gv = !!q && !!ps.length && innerWidth >= 900; host.classList.toggle("gv", gv); host._w = [];
+  host.innerHTML = gv ? `<div class="gv-l">${q ? `<p class="gv-q">${esc(q)}</p>` : ""}<div class="rv">${markAnswer(text, [...ms, ...probeMarks(ps)])}</div></div><div class="gv-r"></div><svg class="gv-wire" aria-hidden="true"></svg>` : `<div class="rv">${markAnswer(text, [...ms, ...probeMarks(ps)])}</div>`;
+  const rv = host.querySelector(".rv"), els = [...rv.querySelectorAll("mark")];
+  els.forEach((m) => m.classList.add("rv-pend"));
+  const kind = (m) => (m.classList.contains("m-right") ? 0 : m.classList.contains("m-mixed") ? 1 : 2);
+  const seq = els.filter((m) => !m.classList.contains("m-probe")).sort((a, b) => kind(a) - kind(b));
+  let t = 450;
+  seq.forEach((m) => {
+    const nt = m.dataset.note; setTimeout(() => { m.classList.remove("rv-pend"); m.classList.add("rv-in"); if (nt) notePop(m, nt, m.classList.contains("m-wrong") ? "wrong" : "mixed"); }, t);
+    t += nt ? Math.min(2600, noteMs(nt) * 0.6) : 750;
+  });
+  log("reveal", { marks: seq.length, probes: ps.length });
+  setTimeout(() => { els.forEach((m) => m.classList.remove("rv-pend")); if (ps.length) bubbleNext(host, rv, ctx, onDone); else if (onDone) onDone(); }, t + 250);
+}
+// v18 (Aneesh): instead of explaining underneath, a small note pops out of the phrase from the side, then folds back into it.
+// Tap (or hover) the phrase to see it again.
+const noteMs = (t) => 1800 + nWords(t) * 280;
+function showNote(m, auto) {
+  if (!m || !m.dataset.note || !m.isConnected) return 0;
+  document.querySelectorAll(".note-pop").forEach((n) => n.remove());
+  const n = document.createElement("span"); n.className = "note-pop nk-" + (m.dataset.nk || "mixed"); n.textContent = m.dataset.note;
+  document.body.append(n);
+  const r = m.getBoundingClientRect(), w = Math.min(300, innerWidth - 24), side = false; // below the phrase: never covers the rest of their sentence
+  n.style.width = w + "px";
+  if (side) { n.classList.add("ns"); n.style.left = r.right + 14 + scrollX + "px"; n.style.top = r.top + scrollY + r.height / 2 + "px"; }
+  else { n.classList.add("nb"); n.style.left = Math.max(12, Math.min(r.left, innerWidth - w - 12)) + scrollX + "px"; n.style.top = r.bottom + 10 + scrollY + "px"; n.style.setProperty("--nx", Math.max(14, r.left + 14 - Math.max(12, Math.min(r.left, innerWidth - w - 12))) + "px"); }
+  const ms = auto ? noteMs(m.dataset.note) : 4000;
+  clearTimeout(m._nt); m._nt = setTimeout(() => { n.classList.add("note-out"); setTimeout(() => n.remove(), 380); m.classList.add("noted"); }, ms);
+  return ms;
+}
+function notePop(m, text, kind) {
+  if (!m || !text) return 0;
+  m.dataset.note = text; m.dataset.nk = kind || "mixed";
+  if (!m._nw) { m._nw = true; m.addEventListener("click", () => showNote(m, false)); m.addEventListener("mouseenter", () => { if (m.classList.contains("noted")) showNote(m, false); }); }
+  log("note", { kind }); return showNote(m, true);
+}
+window.addEventListener("scroll", () => document.querySelectorAll(".note-pop").forEach((n) => n.remove()), { passive: true });
+function anchorFor(rv, phrase) {
+  const lo = String(phrase).toLowerCase(), ms = [...rv.querySelectorAll("mark")];
+  return ms.find((m) => m.classList.contains("m-probe") && m.textContent.toLowerCase() === lo) || ms.find((m) => lo.includes(m.textContent.toLowerCase()) || m.textContent.toLowerCase().includes(lo)) || ms[0] || rv;
+}
+function bubbleNext(host, rv, ctx, onDone) {
+  const p = nextProbe(ctx);
+  if (!p || ctx.done || (ctx.rounds || 0) >= PROBE_MAX) {
+    if (ctx.idea && circling(ctx.idea) && !ctx.taught && !host.querySelector(".breather:last-child")) { ctx.taught = true; log("probe-held", { idea: ctx.idea, flat: flatOn(ctx.idea) }); breather(host, ctx.idea, "circling"); }
+    ctx.done = true; if (onDone) onDone(); return;
+  }
+  if (ctx.idea && (tired() || circling(ctx.idea))) { // flat twice, or tired: teach, don't ask
+    ctx.done = true; log("probe-held", { idea: ctx.idea, flat: flatOn(ctx.idea), tired: tired() });
+    breather(host, ctx.idea, circling(ctx.idea) ? "circling" : "streak");
+    setTimeout(() => { if (onDone) onDone(); }, 900); return;
+  }
+  if (ctx.idea && flatOn(ctx.idea) === 1 && !ctx.pieced) { // flat once: one piece, then keep asking
+    ctx.pieced = true; if (breather(host, ctx.idea, "piece")) { setTimeout(() => bubbleNext(host, rv, ctx, onDone), 1400); return; }
+  }
+  const a = anchorFor(rv, p.from ? "" : p.text); a.classList.add("rv-ask");
+  const b = document.createElement("div"); b.className = "bub";
+  const ax = Math.max(18, Math.min(a.offsetLeft + a.offsetWidth / 2, rv.clientWidth - 18));
+  b.style.setProperty("--ax", ax + "px");
+  b.innerHTML = `<p class="bq">${esc(p.ask)}</p>${answerBox("probe", "A few words…", `<button class="btn ghost" data-k data-pskip>Skip</button>`)}`;
+  sideOf(host).append(b); wireTo(host, a, b); if (!p.offered) { p.offered = true; noteAsked(ctx.idea, p.ask); }
+  log("probe-offer", { where: ctx.where, idea: ctx.idea, kind: p.kind, bubble: true });
+  b.querySelector("[data-pskip]").addEventListener("click", () => { p.skipped = true; ctx.done = true; log("probe-skip", { where: ctx.where, idea: ctx.idea }); choice("probe", -1); a.classList.remove("rv-ask"); b.classList.add("bub-out"); setTimeout(() => { b.remove(); if (onDone) onDone(); }, 250); });
+  wireAnswer(b, async (t, idk) => {
+    b.querySelector("[data-form]").innerHTML = `<p class="thinking">Kube is reading…</p>`;
+    await probeGrade(ctx, p, t, idk);
+    a.classList.remove("rv-ask"); if (p.cleared) { a.className = "m-right rv-in"; masteryNudge(); } else if (p.verdict === "partly") a.className = "m-mixed rv-in";
+    b.innerHTML = `<p class="bq small">${esc(p.ask)}</p>${t && !idk ? `<p class="b-said">${markAnswer(t, p.marks || [])}</p>` : ""}<p class="b-res ${p.cleared ? "ok" : "half"}">${p.cleared ? "✓ Cleared up" : p.verdict === "partly" ? "~ Getting there" : "Not yet"}</p>`;
+    b.classList.add("bub-done"); drawWires(host);
+    // what's missing pops out of the phrase in their answer, then folds back in (no paragraph underneath)
+    const said = b.querySelector(".b-said mark.m-mixed, .b-said mark.m-wrong") || b.querySelector(".b-said") || a;
+    const wait = p.say && !p.cleared ? notePop(said, p.say, p.verdict === "partly" ? "mixed" : "wrong") : 0;
+    setTimeout(() => bubbleNext(host, rv, ctx, onDone), p.cleared ? 900 : Math.max(1600, wait * 0.7));
+  });
+}
+// a mastery score that visibly goes up (never down) when Kube's read rises
+function masteryNudge() { const el = $("mastery"); if (!el) return; el.classList.remove("glow"); void el.offsetWidth; el.classList.add("glow"); }
+function masteryShow() {
+  const el = $("mastery"); if (!el) return;
+  el.hidden = !$("s-start").hidden || !$("s-end").hidden;
+  const v = Math.max(S.mShown || 0, S.read ? Math.round(S.read.overall) : 0), up = v - (S.mShown || 0);
+  const lastAns = [...S.ev].reverse().find((e) => e.where !== "self");
+  if (up > 0 && !(lastAns && lastAns.idk)) {
+    S.mShown = v; log("mastery-up", { v, up });
+    const n = $("m-n"), from = v - up; let c = from; const tm = setInterval(() => { c = Math.min(v, c + 1); n.textContent = c + "%"; if (c >= v) clearInterval(tm); }, 40);
+    $("m-fill").style.width = v + "%"; el.classList.remove("bump"); void el.offsetWidth; el.classList.add("bump");
+    const f = document.createElement("span"); f.className = "m-plus"; f.textContent = `+${up}`; el.append(f); setTimeout(() => f.remove(), 1500);
+  }
+}
 // v8: the reason behind each highlight, as a short list under the answer
 function markNotes(marks, text) {
   const lo = String(text || "").toLowerCase(), ms = (Array.isArray(marks) ? marks : []).filter((m) => m && m.note && m.text && lo.includes(String(m.text).toLowerCase()) && ["right", "mixed", "wrong"].includes(m.kind));
@@ -639,6 +1013,7 @@ const WHEEL = (x, y, r = 26, o = "") => `<g ${o}><g class="spin"><circle cx="${x
 const SHIP = (x, y, w = 150, o = "") => `<g ${o}><path class="d-hull" d="M${x} ${y}h${w}l-18 34h-${w - 36}z"/></g>`;
 const SEA = (y, vb = 420) => `<rect class="d-sea" x="0" y="${y}" width="${vb}" height="200"/><path d="M0 ${y}q20-6 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="var(--sea-ink)" stroke-width="1.5" opacity=".4"/>`;
 const PIC = {
+  big: () => svg(`<g transform="translate(40 44) scale(1.55)">${SRV(0, 0, false)}</g>${M(90, 186, "one huge server")}${T(90, 32, "it dies: all down", `font-size="13" font-weight="700" fill="var(--wrong)"`)}${[[230, 50], [310, 50], [230, 130], [310, 130]].map(([x, y], i) => `<g transform="translate(${x} ${y}) scale(.8)">${SRV(0, 0, i !== 1)}</g>`).join("")}${M(300, 214, "many small ones")}${T(300, 32, "one dies: the rest keep going", `font-size="13" font-weight="700"`)}`),
   crash: () => svg(`${USERS(40, 74, 4, 120)}${SRV(178, 60, true, "", "c-srv")}${BOX(183, 28, "app", "g", 54, 28, `id="c-app"`)}${PERSON(345, 150, true, `id="c-person"`)}<g id="c-phone" opacity="0"><rect x="300" y="96" width="18" height="30" rx="3" fill="var(--wrong)" class="buzz"/></g>${M(345, 200, "the on-call person")}${T(370, 32, "3:00 a.m.", `id="c-clock" font-size="17" font-weight="700"`)}${M(70, 158, "visitors")}<text id="c-down" class="d-t" x="210" y="172" text-anchor="middle" font-size="15" font-weight="700" fill="var(--wrong)" opacity="0">shop is down</text>`),
   heal: () => svg(`${USERS(30, 84, 4, 92)}${WHEEL(210, 30, 18)}${M(210, 72, "Kubernetes")}<text id="h-note" class="d-m" x="210" y="88" text-anchor="middle" font-size="11.5" opacity="0">A stopped checking in</text>${SRV(130, 100, true, "", "h-a")}${M(162, 196, "machine A")}${SRV(260, 100, true, "", "h-b")}${M(292, 196, "machine B")}<g id="h-pods">${BOX(135, 108, "app", "g", 54, 26)}${BOX(135, 142, "app", "g", 54, 26)}</g><g id="h-new" opacity="0">${BOX(265, 108, "app", "g", 54, 26)}${BOX(265, 142, "app", "g", 54, 26)}</g>${PERSON(380, 150, true)}${T(380, 40, "3:00 a.m.", `id="h-clock" font-size="17" font-weight="700"`)}`),
   traffic: () => svg(`${USERS(30, 40, 9, 140)}${SRV(190, 70)}${BOX(195, 36, "app", "g", 54, 28)}<rect x="290" y="70" width="18" height="100" rx="4" fill="var(--surface)" stroke="var(--line)" stroke-width="2"/><rect class="d-bad" x="292" y="74" width="14" height="94" rx="3" style="transform-origin:299px 168px;animation:grow 2s both"/>${M(299, 190, "load")}${T(210, 214, "9 visitors · 1 server", `font-size="13"`)}`),
@@ -675,7 +1050,7 @@ const PIC = {
 };
 
 // ---------- state ----------
-const S = { known: {}, done: {}, vis: new Set(), turns: [], n: 0, max: 3, mode: "q", focusIdea: 0, words: new Set(), sub: null, guess: {} };
+const S = { known: {}, done: {}, vis: new Set(), turns: [], n: 0, max: 6, mode: "q", focusIdea: 0, words: new Set(), sub: null, guess: {} };
 let lastAct = Date.now(), kubeBusyUntil = 0;
 
 // ---------- keyboard: arrows move Kube's ring, Enter chooses ----------
@@ -684,6 +1059,7 @@ const layer = () => !$("read-pop").hidden ? $("read-pop") : !$("drill").hidden ?
 function targets() {
   const L = layer(), list = [...L.querySelectorAll("[data-k]")];
   if (!$("kube-b").hidden && $("wordcard").hidden && $("drill").hidden) list.push(...$("kube-b").querySelectorAll("[data-k]"));
+  if (!$("clock-card").hidden) list.push(...$("clock-card").querySelectorAll("[data-k]"));
   return list.filter((e) => !e.disabled && e.offsetParent !== null && e.getBoundingClientRect().width > 0);
 }
 function ring(el, scroll = true) {
@@ -730,12 +1106,26 @@ document.addEventListener("keydown", (e) => {
   }
   if (e.key.startsWith("Arrow")) { e.preventDefault(); move(e.key); return; }
   if (e.key === "Enter" || e.key === " ") {
+    if (S.sub && S.sub.sim && Date.now() - S.sub.sim < 6000) { e.preventDefault(); return; } // v12: Enter during a crash animation used to land on "← Map"
     if (!KB.cur || !targets().includes(KB.cur)) { e.preventDefault(); return ringDefault(); }
     e.preventDefault(); if (KB.cur.tagName === "TEXTAREA") KB.cur.focus(); else KB.cur.click(); return;
   }
   if (e.key === "Escape") { if (!$("read-pop").hidden) return $("read-close").click(); if (!$("drill").hidden) return closeDrill(); if (!$("wordcard").hidden) return closeWord(); if (!$("sub").hidden) return closeSub(); }
 });
 document.addEventListener("pointerdown", () => { lastAct = Date.now(); act(); });
+document.addEventListener("visibilitychange", () => { if (document.hidden) { (S.sig.away = S.sig.away || []).push(Date.now()); log("tab-away", {}); } else { lastAct = Date.now(); log("tab-back", {}); } tickEnergy(); });
+document.addEventListener("keydown", () => { lastAct = Date.now(); }, true);
+// v20 (Aneesh): a clear way to dictate. Ctrl+M starts/stops the mic on the answer box on screen.
+document.addEventListener("keydown", (e) => {
+  if (!(e.ctrlKey && !e.altKey && (e.key === "m" || e.key === "M"))) return;
+  e.preventDefault();
+  const boxes = [...document.querySelectorAll(".answer")].filter((a) => a.offsetParent && a.querySelector("[data-mic]"));
+  const a = (document.activeElement && document.activeElement.closest && document.activeElement.closest(".answer")) || boxes[boxes.length - 1];
+  const m = a && a.querySelector("[data-mic]");
+  if (m) { m.click(); log("mic-key", {}); } else if (!micOk()) kubeSay("Voice works when the page is open on its own (the live site), not inside this preview.", null, 5000);
+}, true);
+setTimeout(() => { const k = $("keys-mic"); if (k) k.innerHTML = micOk() ? ` · <kbd>Ctrl</kbd>+<kbd>M</kbd> talk` : ` · <span title="Voice needs the page open on its own, e.g. the live site">voice: live site only</span>`; }, 0);
+document.addEventListener("wheel", () => { lastAct = Date.now(); }, { passive: true });
 let mmT = 0; document.addEventListener("mousemove", () => { const n = Date.now(); if (n - mmT > 400) { mmT = n; lastAct = n; act(); } });
 document.addEventListener("focusin", (e) => { if (e.target.matches("[data-k]")) ring(e.target, false); });
 new MutationObserver(() => { if (!KB.cur || !targets().includes(KB.cur)) requestAnimationFrame(ringDefault); }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ["hidden"] });
@@ -769,7 +1159,7 @@ function showWord(id, then) {
 function closeWord() { $("wordcard").hidden = true; const t = closeWord.then; closeWord.then = null; KB.cur = null; if (t) t(); else ringDefault(); }
 
 // ---------- screens ----------
-let show = function (id) { document.querySelectorAll(".screen").forEach((s) => { s.hidden = s.id !== id; }); window.scrollTo(0, 0); KB.cur = null; setTimeout(ringDefault, 40); };
+let show = function (id) { document.body.classList.toggle("on-start", id === "s-start"); document.querySelectorAll(".screen").forEach((s) => { s.hidden = s.id !== id; }); window.scrollTo(0, 0); KB.cur = null; setTimeout(ringDefault, 40); };
 $("start-face").innerHTML = FACE("smile"); $("kube-face").innerHTML = FACE("smile");
 document.querySelectorAll("[data-pre]").forEach((b) => b.addEventListener("click", () => { S.pre = +b.dataset.pre; log("start", { pre: S.pre, group: S.group }); keysStart(); }));
 
@@ -790,15 +1180,15 @@ function talkStart() {
   $("talk-log").innerHTML = ""; talkMsg("kube", Q1); talkInput();
 }
 function talkMsg(who, text) { const p = document.createElement("div"); p.className = "msg " + (who === "kube" ? "kube-m" : "you"); p.textContent = text; $("talk-log").append(p); S.turns.push({ who, text }); }
-function prog() { const left = S.max - S.n; $("talk-prog").innerHTML = `<span class="dots">${Array.from({ length: S.max }, (_, k) => `<i class="${k < S.n ? "done" : k === S.n ? "on" : ""}"></i>`).join("")}</span>${left <= 1 ? "Last question" : `Question ${S.n + 1} · up to ${S.max}`}`; }
+function prog() { const left = S.max - S.n; $("talk-prog").innerHTML = `<span class="dots">${Array.from({ length: S.max }, (_, k) => `<i class="${k < S.n ? "done" : k === S.n ? "on" : ""}"></i>`).join("")}</span>${left <= 1 ? "Last question" : `Question ${S.n + 1} · at most ${S.max}`}`; }
 const micOk = () => (window.SpeechRecognition || window.webkitSpeechRecognition) && window.self === window.top;
 function answerBox(id, placeholder, extra = "") {
-  return `<div data-form><div class="answer">${micOk() ? `<button class="mic" data-k data-mic>Talk</button>` : ""}<textarea data-k data-ta="${id}" rows="2" placeholder="${esc(placeholder)}"></textarea></div>
+  return `<div data-form><div class="answer">${micOk() ? `<button class="mic" data-k data-mic title="Talk instead of typing (Ctrl+M)">🎤 Talk<small>Ctrl+M</small></button>` : ""}<textarea data-k data-ta="${id}" rows="2" placeholder="${esc(placeholder)}"></textarea></div>
     <div class="row"><button class="btn" data-k data-send disabled>Send</button><button class="btn ghost" data-k data-idk>I don't know</button>${extra}</div></div>`;
 }
 function wireAnswer(root, onSend) {
   const ta = root.querySelector("textarea"), send = root.querySelector("[data-send]"), mic = root.querySelector("[data-mic]"), t0 = Date.now();
-  const sig = (t, idk) => { S.sig.answers.push({ t: Date.now(), words: idk ? 0 : nWords(t), ms: Date.now() - t0, idk }); tickEnergy(); };
+  const sig = (t, idk) => { S.qStreak = (S.qStreak || 0) + 1; S.sig.answers.push({ t: Date.now(), words: idk ? 0 : nWords(t), ms: Date.now() - t0, idk }); tickEnergy(); };
   ta.addEventListener("input", () => { send.disabled = !ta.value.trim(); lastAct = Date.now(); });
   send.addEventListener("click", () => { const t = ta.value.trim(); if (t) { sig(t, false); onSend(t, false); } });
   root.querySelector("[data-idk]").addEventListener("click", () => { sig("", true); onSend("", true); });
@@ -812,8 +1202,8 @@ function toggleMic(btn, ta, send) {
   try {
     rec = new SR(); rec.lang = "en-US"; rec.continuous = true; rec.interimResults = true; const base = ta.value ? ta.value + " " : "";
     rec.onresult = (e) => { let t = ""; for (let i = 0; i < e.results.length; i++) t += e.results[i][0].transcript; ta.value = base + t; send.disabled = !ta.value.trim(); lastAct = Date.now(); };
-    rec.onend = () => { rec = null; btn.classList.remove("on"); btn.textContent = "Talk"; };
-    rec.start(); btn.classList.add("on"); btn.textContent = "Done";
+    rec.onend = () => { rec = null; btn.classList.remove("on"); btn.innerHTML = "🎤 Talk<small>Ctrl+M</small>"; };
+    rec.start(); btn.classList.add("on"); btn.innerHTML = "■ Stop<small>Ctrl+M</small>";
   } catch (e) { rec = null; btn.remove(); }
 }
 function talkInput() {
@@ -831,36 +1221,68 @@ Conversation so far:
 ${S.turns.map((t) => `${t.who === "kube" ? "Kube" : "Learner"}: ${t.text}`).join("\n")}
 
 Judge each idea they gave evidence about: "known" (explained it in their own words AND it held up when you checked), "partly" (sounds right but not checked yet, or vague), "unknown" (confirmed they don't know: a miss, then a miss again on a simpler version). Naming a term isn't knowing it. Leave out ideas with no evidence.
-Rules: an answer that sounds right the first time is only "partly"; your next question checks it in a new situation (never repeat the question). One "I don't know" isn't proof: ask a simpler, everyday version first. Stop early (done: true) once idea 1 or 2 is confirmed unknown: the lesson starts from the basics.
+Adapt like a good tutor (the ideas build on each other, 1 to 6):
+- Right answer: an answer that sounds right the first time is only "partly"; check it with a new situation (never repeat the question). Once it holds up, drill down ONE level deeper on that idea (why or how, not what) or move on to the next idea in the chain, so someone who knows a lot gets asked more.
+- Miss or "I don't know": one miss isn't proof. Drill DOWN to what the idea rests on with a simpler, everyday question (e.g. for idea 1: what a server is; for idea 2: what an app needs around it to run; for idea 5: who restarts a crashed app today). That finds where their knowledge stops. A second miss there = "unknown".
+- Stop (done: true) when you know enough: two ideas confirmed unknown, or a basic (idea 1 or 2) confirmed unknown, or they've shown ideas 1-6, or the questions would only repeat.
 This was answer ${S.n} of at most ${S.max}. The learner's energy right now: ${S.E.label} (${S.E.score}/100). If it's low, keep questions shorter and stop sooner.
-Reply with JSON only: {"map": {"1": {"s": "partly", "e": "a few of their words"}}, "say": "short warm reaction, max 12 words, no teaching", "next": "your next question, max 24 words, everyday words, built on their words, or null", "done": false}`;
+Also ${MARKS_RULE}.
+Reply with JSON only: {"map": {"1": {"s": "partly", "e": "a few of their words"}}, "marks": [{"text": "exact phrase", "kind": "right"}], "next": "your next question (${CLEAR}), or null", "done": false}`;
 }
 function talkFallback(text, idk) {
   const map = {};
   if (!idk) IDEAS.forEach((x) => { if (x.kw.test(text)) map[x.id] = { s: "partly", e: text.slice(0, 80) }; });
+  if (S.mode === "basic") {
+    const k = S.checking, ok = !idk && nWords(text) >= 4; map[k] = { s: ok ? "partly" : "unknown", e: idk ? "I don't know." : text.slice(0, 80) };
+    S.misses = (S.misses || 0) + (ok ? 0 : 1);
+    if (!ok && (k <= 2 || S.misses >= 2)) return { map, say: "That's fine. We'll start there.", next: null, done: true };
+    return talkNextIdea(map);
+  }
   if (S.mode === "check") {
-    const k = S.checking; map[k] = { s: !idk && (IDEAS[k - 1].kw.test(text) || nWords(text) >= 8) ? "known" : "partly", e: idk ? "" : text.slice(0, 80) };
-    if (idk) map[k] = { s: "partly", e: "" };
+    const k = S.checking, ok = !idk && (IDEAS[k - 1].kw.test(text) || nWords(text) >= 8);
+    map[k] = { s: ok ? "known" : "partly", e: idk ? "" : text.slice(0, 80) };
+    if (!ok) { S.mode = "basic"; return { map, say: "Okay, one step back.", next: BASIC[k] }; }
+    return talkNextIdea(map);
   }
   if (S.mode === "confirm" && (idk || !Object.keys(map).length)) { map[1] = { s: "unknown", e: idk ? "I don't know." : text.slice(0, 80) }; return { map, say: "That's fine. We'll start from the very beginning.", next: null, done: true }; }
   const merged = { ...S.known, ...map };
   if (S.mode === "q" && (idk || !Object.keys(map).length)) { S.mode = "confirm"; return { map, say: "", next: SIMPLER }; }
   const toCheck = IDEAS.map((x) => x.id).find((id) => merged[id] && merged[id].s === "partly" && id !== S.checking && !(S.checked || []).includes(id));
   if (toCheck) { S.mode = "check"; S.checking = toCheck; S.checked = [...(S.checked || []), toCheck]; return { map, say: "Sounds right. Let me check one thing.", next: CHECKQ[toCheck] }; }
-  return { map, say: "Got it, thanks.", next: null, done: true };
+  return talkNextIdea(map);
+}
+// v13 (Aneesh): when they're getting it right, keep asking (the next idea in the chain); when they miss, drill down to the basics.
+const BASIC = {
+  1: "Simpler one: what's a server, in your own words?",
+  2: "Simpler: when you install an app, does it need anything else on the computer to run?",
+  3: "Simpler: why might a big shop's website run on more than one computer?",
+  4: "Simpler: if an app crashes today, who restarts it?",
+  5: "Simpler: what does a thermostat do when the room gets colder than you set?",
+  6: "Simpler: if one computer dies, what would have to happen for the app to keep running?",
+};
+function talkNextIdea(map) {
+  const merged = { ...S.known, ...map }, asked = S.checked || [];
+  const next = IDEAS.map((x) => x.id).find((id) => !(merged[id] && merged[id].s === "known") && !asked.includes(id) && !(merged[id] && merged[id].s === "unknown"));
+  if (!next || S.n >= S.max) return { map, say: "Got it, thanks.", next: null, done: true };
+  S.mode = "check"; S.checking = next; S.checked = [...asked, next];
+  return { map, say: "Nice. Next one.", next: CHECKQ[next] };
 }
 async function talkAnswer(text, idk) {
   if (/^\s*(not sure|no idea|i (don'?t|do not) know|dunno|idk|no clue)\b/i.test(text) && nWords(text) <= 5) idk = true;
   const askedQ = [...S.turns].reverse().find((t) => t.who === "kube"); ev({ where: "talk", q: askedQ ? askedQ.text : Q1, a: idk ? "" : text, idk });
-  talkMsg("you", idk ? "I don't know." : text); S.n++; log("talk", { n: S.n, idk, words: nWords(text) });
+  talkMsg("you", idk ? "I don't know." : text); const youEl = $("talk-log").lastElementChild; S.n++; log("talk", { n: S.n, idk, words: nWords(text) });
   $("talk-box").innerHTML = `<p class="thinking">Kube is thinking…</p>`;
   let r = await askClaude(talkPrompt());
   if (!r || typeof r !== "object") r = talkFallback(text, idk);
   Object.entries(r.map || {}).forEach(([id, v]) => { if (v && ["known", "partly", "unknown"].includes(v.s) && IDEAS[id - 1]) S.known[id] = { s: v.s, e: String(v.e || "").slice(0, 100) }; });
-  if (r.say) talkMsg("kube", String(r.say));
   updateRead("talk");
-  if (S.n >= S.max || r.done || !r.next || (S.n >= 2 && pace() === "low")) return setTimeout(talkEnd, 900);
-  talkMsg("kube", String(r.next)); talkInput();
+  const marks = idk ? [] : Array.isArray(r.marks) ? r.marks : IDEAS.flatMap((x) => wordMarks(x, text)).slice(0, 4);
+  const go = () => {
+    if (S.n >= S.max || r.done || !r.next || (S.n >= 2 && pace() === "low")) return setTimeout(talkEnd, 700);
+    talkMsg("kube", String(r.next)); talkInput();
+  };
+  $("talk-box").innerHTML = "";
+  if (marks.length) revealAnswer(youEl, text, marks, null, () => setTimeout(go, 500)); else go();
 }
 function talkEnd() {
   if (rec) rec.stop();
@@ -869,21 +1291,21 @@ function talkEnd() {
 }
 // v8: what Kube heard in the warm-up, as bars that rise a little. One good answer isn't the whole picture, so they stop low.
 const HEARD = { known: 35, partly: 15, unknown: 0 };
+const KNOW = { 1: "One server can crash or get swamped", 2: "Containers pack an app with what it needs", 3: "Apps run as many pieces and copies", 4: "That's too much to manage by hand", 5: "You tell Kubernetes the goal; it keeps it true", 6: "Kubernetes moves apps off a dead machine" };
 async function heardShow() {
   show("s-heard"); $("heard-card").innerHTML = `<p class="thinking">Kube is adding it up…</p>`;
   for (let i = 0; i < 40 && readBusy; i++) await new Promise((ok) => setTimeout(ok, 150));
-  // same numbers as Kube's read (capped: saying it right once is at most 45%)
-  const rows = IDEAS.map((x) => { const k = S.known[x.id]; return { x, v: S.read && S.read.conf[x.id] != null ? S.read.conf[x.id] : k ? HEARD[k.s] || 0 : 0, s: k ? k.s : null, e: k && k.e }; });
-  const any = rows.some((r) => r.v > 0);
-  $("heard-card").innerHTML = `<div class="talk-top"><div class="face">${FACE("happy")}</div><div><b>Here's what I heard</b><small class="muted">${any ? "A good start. One answer isn't the whole picture, so these only go up a little." : "Nothing yet, and that's fine. We'll start from the beginning."}</small></div></div>
-    <div class="heard">${rows.map((r, i) => `<div style="animation-delay:${i * 0.12}s"><b>${esc(r.x.q)}<small>${r.s === "known" ? "you explained it" : r.s === "partly" ? "you touched on it" : r.s === "unknown" ? "new to you" : "didn't come up"}</small></b><span class="b"><i data-w="${r.v}"></i></span><span class="n" data-n="${r.v}">0%</span></div>`).join("")}</div>
-    <div class="row"><button class="btn" data-k id="heard-go" data-rec>Continue →</button></div>`;
-  $("heard-go").addEventListener("click", shipStart);
-  $("heard-card").querySelectorAll(".heard>div").forEach((row, i) => setTimeout(() => {
-    const bar = row.querySelector("i"), n = row.querySelector(".n"), to = +bar.dataset.w; bar.style.width = to + "%";
-    let v = 0; const t = setInterval(() => { v = Math.min(to, v + 2); n.textContent = v + "%"; if (v >= to) clearInterval(t); }, 30);
-  }, 500 + i * 350));
-  log("heard", { rows: rows.map((r) => [r.x.id, r.v]) });
+  const und = (S.read && S.read.understands) || [];
+  const rows = IDEAS.map((x) => { const k = S.known[x.id], u = und.find((u) => u.idea === x.id); const s = k ? k.s : u ? "partly" : null; return { x, s, text: KNOW[x.id], quote: (u && u.quote) || (k && k.e) || "" }; }).filter((r) => r.s === "known" || r.s === "partly");
+  const any = rows.length > 0;
+  $("heard-card").innerHTML = `<h2 class="kn-h">${any ? "You already know" : "Fresh start"}</h2>
+    <ul class="kn">${any ? rows.map((r) => `<li class="${r.s}"><i>${r.s === "known" ? "✓" : "~"}</i><span>${esc(r.text)}${r.s === "partly" ? ` <small>partly</small>` : ""}</span></li>`).join("") : `<li class="none"><i>→</i><span>We'll build it up from the start.</span></li>`}</ul>
+    <div class="row kn-go" hidden><button class="btn" data-k id="heard-go" data-rec>${any ? "Now the rest →" : "Let's go →"}</button></div>`;
+  $("heard-go").addEventListener("click", () => { log("heard-go"); S.mapIntro = true; mapStart(); });
+  const lis = [...$("heard-card").querySelectorAll(".kn li")];
+  lis.forEach((li, i) => setTimeout(() => li.classList.add("in"), 350 + i * 650));
+  setTimeout(() => { $("heard-card").querySelector(".kn-go").hidden = false; KB.cur = null; ring($("heard-go"), false); }, 500 + lis.length * 650);
+  log("heard", { rows: rows.map((r) => [r.x.id, r.s]) });
 }
 
 // ---------- 2. the ship picture: four beats, the analogy the module comes back to ----------
@@ -903,7 +1325,7 @@ function shipBeat() {
   $("ship-back").hidden = beat === 0; KB.cur = null; setTimeout(() => ring($("ship-next"), false), 30);
   log("ship", { beat });
 }
-$("ship-next").addEventListener("click", () => { if (beat < BEATS.length - 1) { beat++; shipBeat(); } else mapStart(); });
+$("ship-next").addEventListener("click", () => { if (beat < BEATS.length - 1) { beat++; shipBeat(); } else { S.mapIntro = true; mapStart(); } });
 $("ship-back").addEventListener("click", () => { if (beat > 0) { beat--; shipBeat(); } });
 
 // ---------- 3. the map: grows from what you know ----------
@@ -913,11 +1335,13 @@ function seedVisible() {
   const have = IDEAS.filter((x) => S.done[x.id] === "known").map((x) => x.id);
   have.forEach((id) => { S.vis.add(id); NEXT[id].forEach((n) => S.vis.add(n)); });
   // v5: never just one question. Start with a few different ways in (the problem, containers, what Kubernetes is).
+  // v19 (Aneesh, Nov 2): if the warm-up showed they know none of it, open with just the first question; the rest grow as they go.
+  if (!have.length && S.warm) { S.vis.add(1); return; }
   for (const id of [1, 2, 5, 3]) { if (S.vis.size >= 3) break; S.vis.add(id); }
 }
 function recIdea() { if (S.steer && IDEAS[S.steer.id - 1] && S.vis.has(S.steer.id)) return IDEAS[S.steer.id - 1]; return IDEAS.find((x) => S.vis.has(x.id) && !S.done[x.id]); }
 // v4: Kube's read decides what's next: a misconception first, then an idea that slipped, then the lowest confidence.
-const revisit = (id) => S.read && S.done[id] && S.done[id] !== "known" && S.done[id] !== "seen" && S.read.conf[id] < 40 && proof(id) < 2;
+const revisit = (id) => !(S.later && S.later[id] && Date.now() - S.later[id] < 180000) && S.read && S.done[id] && S.done[id] !== "known" && S.done[id] !== "seen" && S.read.conf[id] < 40 && proof(id) < 2;
 function steer() {
   const r = S.read; if (!r) { S.steer = null; return; }
   const mis = r.gaps.find((g) => g.kind === "misconception" && IDEAS[g.idea - 1]);
@@ -961,15 +1385,17 @@ function renderMap(keep) {
   IDEAS.forEach((x) => { if (!S.vis.has(x.id)) return; const [px, py] = POS[x.id]; lines.push(`<path class="rope" d="M500 320Q${(px * 10 + 500) / 2} ${(py * 6.4 + 320) / 2 - 30} ${px * 10} ${py * 6.4}"/>`); });
   [[1, 2], [2, 3], [3, 4], [4, 5], [5, 6]].forEach(([a, b]) => { if (S.vis.has(a) && S.vis.has(b)) { const [ax, ay] = POS[a], [bx, by] = POS[b]; lines.push(`<path class="chain ${S.done[a] && S.done[b] ? "" : "faint"}" d="M${ax * 10} ${ay * 6.4}L${bx * 10} ${by * 6.4}"/>`); } });
   if (S.vis.has(6) && S.vis.has(1)) lines.push(`<path class="chain faint" d="M${POS[6][0] * 10} ${POS[6][1] * 6.4}L${POS[1][0] * 10} ${POS[1][1] * 6.4}"/>`);
+  const intro = S.mapIntro; S.mapIntro = false; m.classList.toggle("intro", !!intro);
   m.innerHTML = `<svg class="ropes" viewBox="0 0 1000 640" preserveAspectRatio="none">${lines.join("")}</svg>
-    <button class="center" data-k id="center" ${allDone ? "data-rec" : ""}><div class="hull"><svg viewBox="0 0 46 46">${WHEEL(23, 23, 13)}</svg><b>Why do teams running apps need Kubernetes?</b><small>${allDone ? "Explain it to Kube →" : "Explain it at the end"}</small></div></button>
-    ${IDEAS.filter((x) => S.vis.has(x.id)).map((x) => { const st = S.done[x.id], [px, py] = POS[x.id]; return `<button class="node ${S.drawn.has(x.id) ? "old" : ""} ${st === "known" ? "known" : st ? "done" : ""} ${rec && rec.id === x.id ? "rec" : ""}" data-k data-idea="${x.id}" ${rec && rec.id === x.id ? "data-rec" : ""} style="left:${px}%;top:${py}%"><span class="n"><span>${x.id} · ${esc(x.short)}</span><span>${revisit(x.id) ? "revisit" : st === "known" ? "from your talk" : st === "seen" ? "looked at" : st ? "✓ done" : ""}</span></span><b>${esc(x.q)}</b>${S.read && live() ? `<span class="nproof"><span class="pd">${[1, 2, 3].map((l) => `<i class="${proof(x.id) >= l ? "on" : ""}"></i>`).join("")}</span>${LVL[proof(x.id)]} · ${S.read.conf[x.id]}%</span>` : ""}${rec && rec.id === x.id && S.steer && S.steer.id === x.id && live() ? `<span class="nwhy">Kube: ${esc(S.steer.why)}</span>` : ""}${st === "known" && S.known[x.id] && S.known[x.id].e ? `<em>“${esc(S.known[x.id].e)}”</em>` : ""}</button>`; }).join("")}
+    <button class="center" data-k id="center" ${allDone ? "data-rec" : ""}><div class="hull"><svg viewBox="0 0 46 46">${WHEEL(23, 23, 13)}</svg><span class="kname">Kubernetes</span><b>Why do teams need it?</b>${allDone ? "<small>Explain it to Kube →</small>" : ""}</div></button>
+    ${IDEAS.filter((x) => S.vis.has(x.id)).map((x) => { const st = S.done[x.id], [px, py] = POS[x.id]; return `<button class="node ${S.drawn.has(x.id) ? "old" : ""} ${st === "known" ? "known" : st ? "done" : ""} ${rec && rec.id === x.id ? "rec" : ""}" data-k data-idea="${x.id}" ${rec && rec.id === x.id ? "data-rec" : ""} style="left:${px}%;top:${py}%"><span class="n"><span>${x.id} · ${esc(x.short)}</span><span>${revisit(x.id) ? "revisit" : st ? "✓" : ""}</span></span><b>${esc(x.q)}</b>${S.read && live() && S.readOn ? `<span class="nproof"><span class="pd">${[1, 2, 3].map((l) => `<i class="${proof(x.id) >= l ? "on" : ""}"></i>`).join("")}</span>${LVL[proof(x.id)]} · ${S.read.conf[x.id]}%</span>` : ""}${rec && rec.id === x.id && S.steer && S.steer.id === x.id && live() && S.readOn ? `<span class="nwhy">Kube: ${esc(S.steer.why)}</span>` : ""}${st === "known" && S.known[x.id] && S.known[x.id].e && S.readOn ? `<em>“${esc(S.known[x.id].e)}”</em>` : ""}</button>`; }).join("")}
     ${hidden ? `<p class="more-hint">${hidden} more question${hidden > 1 ? "s appear" : " appears"} as you go</p>` : ""}`;
   m.querySelectorAll("[data-idea]").forEach((b) => b.addEventListener("click", () => pickIdea(+b.dataset.idea)));
+  if (intro) { m.querySelectorAll(".node").forEach((n, i) => { n.style.animationDelay = (1.1 + i * 0.45) + "s"; }); m.querySelectorAll(".rope").forEach((r, i) => { r.style.animationDelay = (0.9 + i * 0.45) + "s"; }); log("map-intro"); }
   $("center").addEventListener("click", () => { if (allDone || !KUBE_TIPS) teachStart(); else kubeSay(`That's the big question. Answer the others first: ${IDEAS.length - doneN} to go.`, [{ label: "Try explaining now", fn: teachStart }, { label: "Keep going", fn: () => ring(document.querySelector(".node.rec")) }], 9000); });
   IDEAS.forEach((x) => { if (S.vis.has(x.id)) S.drawn.add(x.id); });
   KB.cur = null; const back = keepId && (m.querySelector(`[data-idea="${keepId}"]`) || $(keepId));
-  if (back) ring(back, false); else setTimeout(ringDefault, 40);
+  if (back) ring(back, false); else setTimeout(ringDefault, intro ? 1300 + S.vis.size * 450 : 40);
 }
 function pickIdea(id) {
   const prev = NEXT[id].find((p) => p < id && S.vis.has(p) && !S.done[p]);
@@ -980,14 +1406,15 @@ function pickIdea(id) {
 // ---------- 4. a side question's own small map ----------
 function openSub(id, fixCard) {
   const x = IDEAS[id - 1], seen = S.seenCards[id] = S.seenCards[id] || new Set();
-  S.sub = { id, seen, on: -1, line: 0, guessed: false, tries: 0, asking: false, ans: S.ans[id] || null, order: S.ans[id] ? S.ans[id].order : null }; log("open", { id, fix: fixCard });
+  S.pulledBy = S.pulledBy || {}; const pulled = S.pulledBy[id] = S.pulledBy[id] || new Set(seen);
+  S.sub = { id, seen, pulled, on: -1, line: 0, guessed: false, tries: 0, asking: false, ans: S.ans[id] || null, order: S.ans[id] ? S.ans[id].order : null }; log("open", { id, fix: fixCard });
   const el = $("sub"); el.hidden = false; el.scrollTop = 0;
   el.innerHTML = `<div class="sub-in"><div class="sub-top"><button class="btn ghost" data-k id="sub-back">← Map</button><div class="sub-q"><p class="eyebrow">${x.id} · ${esc(x.short)}</p><h2>${esc(x.q)}</h2></div></div>
     <div class="radial" id="radial"></div><div class="words" id="words"></div><div class="stage" id="stage"></div></div>`;
   $("sub-back").addEventListener("click", closeSub);
   renderWords();
-  if (S.done[id]) x.subs.forEach((_, i) => seen.add(i));
-  if (fixCard != null) { S.sub.guessed = true; renderSub(); return openCard(Math.min(fixCard, x.subs.length - 1)); }
+  if (S.done[id]) x.subs.forEach((_, i) => { seen.add(i); pulled.add(i); });
+  if (fixCard != null) { S.sub.guessed = true; const fc = Math.min(fixCard, x.subs.length - 1); pull(fc, "fix"); renderSub(); return openCard(fc); }
   if (S.done[id] || S.sub.ans || seen.size) { S.sub.guessed = true; return renderSub(); }
   // v5: don't force a guess. Ask: answer it first, or just learn?
   S.sub.asking = true; renderSub();
@@ -995,22 +1422,24 @@ function openSub(id, fixCard) {
   $("stage").innerHTML = `<div class="talk-top"><div class="face">${FACE("talk")}</div><div><b>Want to answer it first?</b><small class="muted">Or skip it and just learn.</small></div></div>
     <div class="row"><button class="btn${hi ? "" : " ghost"}" data-k id="g-yes" ${hi ? "data-rec" : ""}>Take a guess</button><button class="btn${hi ? " ghost" : ""}" data-k id="g-no" ${hi ? "" : "data-rec"}>Just show me</button></div>`;
   $("g-yes").addEventListener("click", () => { choice("guess", 1); guessAsk(); });
-  $("g-no").addEventListener("click", () => { choice("guess", -1); log("guess-skip", { id }); S.sub.guessed = true; S.sub.asking = false; renderSub(); });
+  $("g-no").addEventListener("click", () => { choice("guess", -1); log("guess-skip", { id }); S.sub.guessed = true; S.sub.asking = false; const c = firstKey(); pull(c, "just-show"); renderSub(); openCard(c); });
   KB.cur = null; setTimeout(ringDefault, 40);
 }
 function guessAsk() {
   const x = IDEAS[S.sub.id - 1];
-  $("stage").innerHTML = `<div class="talk-top"><div class="face">${FACE("talk")}</div><div><b>${esc(x.q)}</b><small class="muted">A guess is fine.</small></div></div><div id="guess-box">${answerBox("guess", "Your answer…", MC[x.id] ? `<button class="btn ghost" data-k id="guess-mc">Show choices</button>` : "")}</div>`;
+  $("stage").innerHTML = `<div class="talk-top"><div class="face">${FACE("talk")}</div><div><b>Your guess</b><small class="muted">Any guess is fine.</small></div></div><div id="guess-box">${answerBox("guess", "Your answer…", MC[x.id] ? `<button class="btn ghost" data-k id="guess-mc">Show choices</button>` : "")}</div>`;
   wireAnswer($("guess-box"), guessAnswer);
+  if ($("guess-mc") && wantMC()) { log("mc-auto", { where: "guess", id: x.id, streak: S.qStreak, pace: pace() }); return mcShow($("guess-box"), MC[x.id].guess, guessPick, () => { S.sub.forceType = true; guessAsk(); }); }
   if ($("guess-mc")) $("guess-mc").addEventListener("click", () => { log("mc-open", { where: "guess", id: x.id }); mcShow($("guess-box"), MC[x.id].guess, guessPick, guessAsk); });
 }
 function guessPick(o) {
+  S.qStreak = 0;
   const x = IDEAS[S.sub.id - 1], id = x.id, right = MC[id].guess.find((g) => g[1] === "right")[0];
   S.guess[id] = o.t; S.sub.guessed = true; S.sub.asking = false;
   const ord = x.subs.map((_, i) => i);
-  const a = S.ans[id] = { text: o.t, idk: false, mc: true, verdict: MCV[o.k], right: "", lacking: o.k === "right" ? "" : `“${right}”`, marks: [{ text: o.t, kind: o.k }], ties: {}, order: ord };
+  const a = S.ans[id] = { revealed: true, text: o.t, idk: false, mc: true, verdict: MCV[o.k], right: "", lacking: o.k === "right" ? "" : `“${right}”`, marks: [{ text: o.t, kind: o.k }], ties: {}, order: ord };
   log("guess", { id, mc: true, verdict: a.verdict }); ev({ where: "guess", idea: id, q: x.q, a: `${o.t} (picked from choices)`, mc: true, verdict: a.verdict }); updateRead("guess");
-  S.sub.ans = a; S.sub.order = ord; renderSub(); guessFeedback();
+  S.sub.ans = a; S.sub.order = ord; if (a.verdict !== "right") pull(firstKey(), "guess-" + a.verdict); renderSub(); guessFeedback();
 }
 function guessFallback(x, t, idk) {
   if (idk) return { verdict: "off", right: "", lacking: "All of it so far, and that's fine. Start with the ringed question." };
@@ -1026,21 +1455,27 @@ The idea: ${x.teach}
 Cards that teach it (index: question): ${x.subs.map((c, i) => `${i}: "${c.q}"`).join(", ")}
 Judge their answer: "right" (has the idea in their own words), "partly", or "off". Be fair to rough wording and speech-to-text slips.
 Also ${MARKS_RULE}.
-Reply JSON only: {"verdict": "right|partly|off", "marks": [{"text": "exact phrase", "kind": "right"}], "right": "", "lacking": "what's missing, max 10 words, plain; empty if nothing", "order": [card indices, the ones that fill what's missing first], "ties": {"0": "max 8 words linking their answer to this card"}}`);
+Also ${PROBE_RULE}${noRepeat()}. This is a guess before any teaching: only probe their own thinking (what they meant, why they think so), never quiz facts they haven't seen.
+Reply JSON only: {"verdict": "right|partly|off", "probes": [], "marks": [{"text": "exact phrase", "kind": "right"}], "right": "", "lacking": "what's missing, max 10 words, plain; empty if nothing", "order": [card indices, the ones that fill what's missing first], "ties": {"0": "max 8 words linking their answer to this card"}}`);
   if (!r || !r.verdict) { r = guessFallback(x, t, idk); r.marks = idk ? [] : wordMarks(x, t); }
   const ord = [...new Set([...(Array.isArray(r.order) ? r.order.map(Number).filter((i) => x.subs[i]) : []), ...x.subs.map((_, i) => i)])];
   const a = S.ans[id] = { text: idk ? "" : t, idk, verdict: ["right", "partly", "off"].includes(r.verdict) ? r.verdict : "partly", right: String(r.right || ""), lacking: String(r.lacking || ""), ties: r.ties && typeof r.ties === "object" ? r.ties : {}, marks: Array.isArray(r.marks) ? r.marks.slice(0, 6) : [], order: ord };
-  log("guess", { id, idk, words: nWords(t), verdict: a.verdict }); ev({ where: "guess", idea: id, q: x.q, a: idk ? "" : t, idk, verdict: a.verdict }); updateRead("guess");
+  a.probe = { where: "guess", idea: id, q: x.q, text: t, teach: x.teach, probes: idk ? [] : cleanProbes(r.probes, t), rounds: 0 };
+  log("guess", { id, idk, words: nWords(t), verdict: a.verdict }); ev({ where: "guess", idea: id, q: x.q, a: idk ? "" : t, idk, verdict: a.verdict, rights: a.marks.filter((m) => m && m.kind === "right").length }); updateRead("guess");
   if (!S.sub || S.sub.id !== id) return;
-  S.sub.ans = a; S.sub.order = ord; renderSub(); guessFeedback();
+  a.revealed = idk; S.sub.ans = a; S.sub.order = ord; if (a.verdict !== "right") pull(firstKey(), idk ? "idk" : "guess-" + a.verdict); renderSub(); guessFeedback();
 }
 function guessFeedback() {
+  if (S.sub.ans && !S.sub.ans.revealed) {
+    const a0 = S.sub.ans; $("stage").innerHTML = `<div id="gf-rv"></div>`;
+    return revealAnswer($("gf-rv"), a0.text, a0.marks, a0.probe && a0.probe.probes.length ? a0.probe : null, () => { a0.revealed = true; const br = $("gf-rv") ? [...$("gf-rv").querySelectorAll(".breather")] : []; a0.breather = br.length ? br[br.length - 1].outerHTML.replace("animation", "x") : ""; if (a0.probe) { a0.probe.done = true; a0.probe.probes.filter((q) => q.cleared).forEach((q) => { const lo = q.text.toLowerCase(); (a0.marks || []).forEach((m) => { const t = String(m.text).toLowerCase(); if (lo.includes(t) || t.includes(lo)) m.kind = "right"; }); }); } if (!S.sub || S.sub.ans !== a0) return; renderSub(); guessFeedback(); });
+  }
   const x = IDEAS[S.sub.id - 1], a = S.sub.ans, k = keysLeft(), first = k.length ? k[0] : null, right = a.verdict === "right";
   const head = a.idk ? "No problem. Here's where to start." : right ? "✓ You've got the idea" : a.verdict === "partly" ? (a.mc ? "Mixed up" : "Partly right") : "Not quite yet";
   // v6: fewer words. The highlights on your answer (in the middle) say what's right and what isn't.
-  $("stage").innerHTML = `<p class="verdict ${right ? "ok" : a.verdict === "partly" ? "half" : "no"}">${head}</p>
-    ${a.mc || a.idk ? "" : markNotes(a.marks, a.text)}${a.lacking && !right ? `<p class="fbline miss"><b>${a.mc ? "The right one" : "✗ Missing"}:</b> ${esc(a.lacking)}</p>` : ""}
-    <div class="row">${right ? `<button class="btn" data-k id="gf-check" data-rec>Check yourself →</button>${first != null ? `<button class="btn ghost" data-k id="gf-go">Look around first</button>` : ""}` : first != null ? `<button class="btn" data-k id="gf-go" data-rec>Start: ${esc(x.subs[first].q)} →</button>` : ""}</div>`;
+  $("stage").innerHTML = `${a.breather || ""}<p class="verdict seq ${right ? "ok" : a.verdict === "partly" ? "half" : "no"}">${head}</p>
+    ${a.lacking && !right ? `<p class="fbline miss seq" style="animation-delay:.5s"><b>${a.mc ? "The right one" : "✗ Missing"}:</b> ${esc(a.lacking)}</p>` : ""}
+    <div class="probes" id="gf-probes"></div><div class="row seq" style="animation-delay:1s">${right ? `<button class="btn" data-k id="gf-check" data-rec>Check yourself →</button>${first != null ? `<button class="btn ghost" data-k id="gf-go">Look around first</button>` : ""}` : first != null ? `<button class="btn" data-k id="gf-go" data-rec>Start: ${esc(x.subs[first].q)} →</button>` : ""}</div>`;
   if ($("gf-check")) $("gf-check").addEventListener("click", openCheck);
   if ($("gf-go")) $("gf-go").addEventListener("click", () => openCard(first));
   KB.cur = null; setTimeout(() => ring($("stage").querySelector("[data-rec]") || $("stage").querySelector("[data-k]")), 40);
@@ -1051,41 +1486,51 @@ function renderWords() {
   w.innerHTML = S.words.size ? `<span class="l">Words:</span>${[...S.words].map((id) => `<button class="word" data-k data-word="${id}">${esc(WORDS[id].w)}</button>`).join("")}` : "";
   w.querySelectorAll("[data-word]").forEach((b) => b.addEventListener("click", () => { const id = b.dataset.word; S.words.delete(id); showWord(id); }));
 }
-const keysLeft = () => { const x = IDEAS[S.sub.id - 1]; return (S.sub.order || x.subs.map((s, i) => i)).filter((i) => x.subs[i].key && !S.sub.seen.has(i)); };
+const keysLeft = () => { const x = IDEAS[S.sub.id - 1]; return (S.sub.order || x.subs.map((s, i) => i)).filter((i) => x.subs[i].key && !S.sub.seen.has(i) && S.sub.pulled.has(i)); };
+// v13 (Aneesh, Oct 31): a library of cards and pictures, not all at once. Kube pulls one in only when it reads that you need it:
+// after a guess that misses, after "just show me", after a check that misses (the card that fills that gap), or to fix a mix-up.
+function pull(i, why) { if (i == null || !S.sub || S.sub.pulled.has(i)) return; S.sub.pulled.add(i); log("lib-pull", { id: S.sub.id, i, why }); }
+const libOrder = () => { const x = IDEAS[S.sub.id - 1]; return S.sub.order || x.subs.map((_, i) => i); };
+const firstKey = () => { const x = IDEAS[S.sub.id - 1], o = libOrder(); return o.find((i) => x.subs[i].key && !S.sub.seen.has(i)) ?? o.find((i) => !S.sub.seen.has(i)) ?? o[0]; };
+const libLeft = () => libOrder().filter((i) => !S.sub.pulled.has(i));
 const needCheck = (x) => !S.done[x.id] || S.done[x.id] === "known" || S.done[x.id] === "seen" || revisit(x.id) || (S.done[x.id] === "got" && S.why[x.id] !== "explains");
 const clip = (t, n) => (t = String(t)).length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : t;
 // positions of the branches around the middle (% of the radial map), by how many there are
-const RPOS = { 3: [[50, 11], [83, 82], [17, 82]], 4: [[18, 17], [82, 17], [82, 83], [18, 83]], 5: [[50, 10], [85, 36], [77, 88], [23, 88], [15, 36]] };
+const RPOS = { 1: [[50, 12]], 2: [[24, 16], [76, 16]], 6: [[50, 9], [86, 30], [86, 74], [50, 92], [14, 74], [14, 30]], 3: [[50, 11], [83, 82], [17, 82]], 4: [[18, 17], [82, 17], [82, 83], [18, 83]], 5: [[50, 10], [85, 36], [77, 88], [23, 88], [15, 36]] };
 function renderSub() {
   // v5: a small radial map. The middle is the learner's own answer (or the question, if they skipped it); the questions branch out from it.
   const x = IDEAS[S.sub.id - 1], left = keysLeft(), recI = !S.sub.asking && left.length ? left[0] : -1, a = S.sub.ans;
-  const ord = S.sub.order || x.subs.map((_, i) => i), items = S.sub.asking ? [] : [...ord.map((i) => ({ i, s: x.subs[i] })), { c: true }], P = RPOS[items.length] || RPOS[5];
-  $("radial").classList.toggle("solo", !!S.sub.asking);
+  const ord = (S.sub.order || x.subs.map((_, i) => i)).filter((i) => S.sub.pulled.has(i)), more = libLeft().length;
+  const items = S.sub.asking ? [] : [...ord.map((i) => ({ i, s: x.subs[i] })), { c: true }, ...(more ? [{ lib: true }] : [])], P = RPOS[items.length] || RPOS[5];
+  $("radial").classList.toggle("solo", !!S.sub.asking); $("radial").hidden = !!(a && !a.revealed);
   const focus = S.sub.on !== -1; $("radial").classList.toggle("focus", focus);
   const h2 = $("sub").querySelector(".sub-q h2"); if (h2) h2.hidden = !a; // the question shows once: in the middle, or up top when your answer is in the middle // v7: just the question until they guess or say "just show me"
   const ckRec = !S.sub.asking && !left.length && S.sub.on !== "c" && needCheck(x);
-  const mid = a ? `<div class="r-mid you ${a.idk ? "off" : a.verdict}"><small>${a.idk ? "You said" : { right: "✓ Your answer", partly: "Partly right · your answer", off: "Not quite · your answer" }[a.verdict]}</small><b>${a.idk ? "“I don't know”" : `“${markAnswer(clip(a.text, 170), a.marks)}”`}</b>${a.idk ? "" : legend(a.marks)}</div>`
+  const mid = a ? `<div class="r-mid you ${a.idk ? "off" : a.verdict}"><small>${a.idk ? "You said" : { right: "✓ Your answer", partly: "Partly right · your answer", off: "Not quite · your answer" }[a.verdict]}</small><b>${a.idk ? "“I don't know”" : `“${markAnswer(clip(a.text, 170), [...(a.marks || []), ...probeMarks(a.probe && a.probe.probes)])}”`}</b></div>`
     : `<div class="r-mid"><small>${S.sub.asking ? "The question" : "Just learning"}</small><b>${esc(x.q)}</b></div>`;
   if (focus) { // v8: the open box is the focus; the question (or your answer) and the other branches shrink to a row
     const back = `<button class="r-mid ${a ? "you " + (a.idk ? "off" : a.verdict) : ""}" data-k id="r-back"><small>← ${a ? "Your answer" : "All questions"}</small><b>${esc(clip(a ? (a.idk ? "I don't know" : a.text) : x.q, 70))}</b></button>`;
-    $("radial").innerHTML = back + items.filter((it) => (it.c ? S.sub.on !== "c" : it.i !== S.sub.on)).map((it) => it.c ? `<button class="chip check" data-k data-check>Check yourself</button>` : `<button class="chip ${S.sub.seen.has(it.i) ? "seen" : ""}" data-k data-sq="${it.i}">${esc(it.s.q)}</button>`).join("");
+    $("radial").innerHTML = back + items.filter((it) => (it.lib || (it.c ? S.sub.on !== "c" : it.i !== S.sub.on))).map((it) => it.lib ? `<button class="chip lib" data-k data-lib>More (${more})</button>` : it.c ? `<button class="chip check" data-k data-check>Check yourself</button>` : `<button class="chip ${S.sub.seen.has(it.i) ? "seen" : ""}" data-k data-sq="${it.i}">${esc(it.s.q)}</button>`).join("");
     $("r-back").addEventListener("click", () => { log("focus-back", {}); S.sub.on = -1; renderSub(); if (S.sub.ans && !S.done[x.id]) guessFeedback(); });
     $("radial").querySelectorAll("[data-sq]").forEach((b) => b.addEventListener("click", () => openCard(+b.dataset.sq)));
     if ($("radial").querySelector("[data-check]")) $("radial").querySelector("[data-check]").addEventListener("click", openCheck);
-    KB.cur = null; setTimeout(ringDefault, 40); return;
+    wireLib(); KB.cur = null; setTimeout(ringDefault, 40); return;
   }
   const lines = items.map((it, k) => `<path class="r-ln ${it.c ? "ck" : S.sub.seen.has(it.i) ? "seen" : it.i === recI ? "rec" : ""}" d="M50 50L${P[k][0]} ${P[k][1]}"/>`).join("");
   $("radial").innerHTML = `<svg class="r-lines" viewBox="0 0 100 100" preserveAspectRatio="none">${lines}</svg>${mid}` + items.map((it, k) => {
     const st = `left:${P[k][0]}%;top:${P[k][1]}%;animation-delay:${(k * 0.1).toFixed(1)}s`;
+    if (it.lib) return `<button class="chip lib" data-k data-lib style="${st}">More (${more})<small>if you're curious</small></button>`;
     if (it.c) return `<button class="chip check ${S.sub.on === "c" ? "on" : ""} ${ckRec ? "rec" : ""}" data-k data-check ${ckRec ? "data-rec" : ""} style="${st}">Check yourself<small>${left.length ? "anytime, if you want" : "one question, if you want"}</small></button>`;
     const i = it.i, s = it.s, tie = a && a.ties && a.ties[i];
     return `<button class="chip ${S.sub.seen.has(i) ? "seen" : ""} ${S.sub.on === i ? "on" : ""} ${recI === i && S.sub.on !== i ? "rec" : ""}" data-k data-sq="${i}" ${recI === i && S.sub.on < 0 ? "data-rec" : ""} style="${st}">${esc(s.q)}${tie ? `<small class="tie">${esc(clip(tie, 60))}</small>` : s.tag ? `<small>${esc(s.tag)}</small>` : !s.key ? `<small>optional</small>` : ""}</button>`;
   }).join("");
   $("radial").querySelectorAll("[data-sq]").forEach((b) => b.addEventListener("click", () => openCard(+b.dataset.sq)));
   if ($("radial").querySelector("[data-check]")) $("radial").querySelector("[data-check]").addEventListener("click", openCheck);
+  wireLib();
   if (S.sub.on === -1) $("stage").innerHTML = `<div class="empty" style="min-height:120px"><div><p>${S.done[x.id] ? "Done. Open any question to look again." : "Pick a question. The ringed one is a good start."}</p></div></div>`;
   KB.cur = null; setTimeout(ringDefault, 40);
 }
+function wireLib() { const b = $("radial").querySelector("[data-lib]"); if (b) b.addEventListener("click", () => { const i = libLeft()[0]; choice("extra", 1); pull(i, "asked"); renderSub(); openCard(i); }); }
 function zoomFrom(sel) {
   const el = $("radial") && $("radial").querySelector(sel); const r = el ? el.getBoundingClientRect() : null;
   return () => { const st = $("stage"); if (!st || !r) return; const q = st.getBoundingClientRect(); st.style.transformOrigin = `${r.left + r.width / 2 - q.left}px ${r.top + r.height / 2 - q.top}px`; st.classList.remove("zoom"); void st.offsetWidth; st.classList.add("zoom"); };
@@ -1101,15 +1546,13 @@ function picWhy(x, s) {
   const id = x.id, struggled = S.ev.some((e) => e.idea === id && (e.idk || ["partly", "wrong", "off", "mixed"].includes(e.verdict)))
     || [s.word, s.word2].some((w) => w && S.terms[w] && S.terms[w].s !== "ok");
   if (struggled) return "struggled";
-  if (pace() === "low") return "low energy";
-  const isNew = !(S.known[id] && S.known[id].s === "known") && proof(id) < 2;
-  if (PIC_FIRST.has(s.pic) && isNew) return "new";
+  // v13: fewer diagrams. Only after a struggle; otherwise behind "Show me a picture".
   return "";
 }
 const PIC_NOTE = { new: "Picture first: this one's new to you.", struggled: "Picture first: this part was tricky before.", "low energy": "Picture first: less reading.", random: "", linger: "Here's a picture, in case it helps.", "try-it": "" };
 function openCard(i) {
   const zoom = zoomFrom(`[data-sq="${i}"]`);
-  const x = IDEAS[S.sub.id - 1], s = x.subs[i]; S.sub.on = i; S.sub.line = 0; log("card", { id: x.id, i });
+  const x = IDEAS[S.sub.id - 1], s = x.subs[i]; S.sub.on = i; S.sub.line = 0; S.qStreak = 0; log("card", { id: x.id, i });
   const firstTime = !S.sub.seen.has(i); S.sub.guessed = true; S.sub.asking = false;
   if (!s.key && firstTime) choice("extra", 1);
   if (innerWidth <= 700) setTimeout(() => $("stage") && $("stage").scrollIntoView({ block: "start", behavior: "smooth" }), 60);
@@ -1124,7 +1567,10 @@ function openCard(i) {
   else go();
 }
 function nextLine() {
+  if (!S.sub) return; // v12: a timer or stale button after the sub closed
+  S.sub.sim = 0;
   const x = IDEAS[S.sub.id - 1], s = x.subs[S.sub.on];
+  if (!s) return; // v12: a stale "Tell me more" after going back to the middle
   if (S.sub.line < s.lines.length) {
     const p = document.createElement("div"); p.className = "line" + (S.sub.line ? " small" : ""); p.textContent = s.lines[S.sub.line]; $("lines").append(p);
     if (s.pic === "jobs") $("pic").innerHTML = PIC.jobs(S.sub.line + 1);
@@ -1153,7 +1599,7 @@ function endAsk() {
 // the try-it moments: crash a server, with and without Kubernetes
 function simIntro(s) {
   $("card-acts").innerHTML = `<button class="btn" data-k data-crash data-rec>${s.sim === "heal" ? "Crash machine A" : "Crash the server"} 💥</button>`;
-  $("card-acts").querySelector("[data-crash]").addEventListener("click", () => { $("card-acts").innerHTML = ""; s.sim === "heal" ? simHeal() : simCrash(); });
+  $("card-acts").querySelector("[data-crash]").addEventListener("click", () => { $("card-acts").innerHTML = `<span class="muted" style="font-size:14px">Watch…</span>`; S.sub.sim = Date.now(); s.sim === "heal" ? simHeal() : simCrash(); });
   setTimeout(() => ring($("card-acts").querySelector("[data-crash]")), 40);
 }
 function clockRun(id, from, to, ms, done) {
@@ -1182,8 +1628,9 @@ function openCheck() {
   const zoom = zoomFrom("[data-check]"); setTimeout(zoom, 0);
   const x = IDEAS[S.sub.id - 1], low = pace() === "low"; S.sub.on = "c"; S.sub.tries = 0; S.sub.maxTries = low ? 1 : 2; S.sub.guessed = true; S.sub.asking = false; log("check-open", { id: x.id, low });
   renderSub();
-  $("stage").innerHTML = `<div class="talk-top"><div class="face">${FACE("talk")}</div><div><b>Check yourself</b><small class="muted">In your own words.${low ? " A few words is plenty." : ""}</small></div></div><div class="msg kube-m" style="max-width:100%;margin-bottom:12px">${esc(x.check.q)}</div>${low ? `<p class="line small">Hint: ${esc(x.check.hint)}</p>` : ""}<div id="check-fb"></div><div id="check-box"></div>`;
+  $("stage").innerHTML = `<div class="talk-top"><div class="face">${FACE("talk")}</div><div><b>Check yourself</b><small class="muted">In your own words.${low ? " A few words is plenty." : ""}</small></div></div><div class="msg kube-m" style="max-width:100%;margin-bottom:12px">${esc(x.check.q)}</div>${low ? `<p class="line small">Hint: ${esc(x.check.hint)}</p>` : ""}<div id="check-rv"></div><div id="check-fb"></div><div id="check-box"></div>`;
   checkInput("Your answer…");
+  if (MC[x.id] && wantMC()) { log("mc-auto", { where: "check", id: x.id, streak: S.qStreak, pace: pace() }); mcShow($("check-box"), MC[x.id].check, checkPick, () => { S.sub.forceType = true; checkInput("Your answer…"); }); }
 }
 function checkInput(ph) {
   const x = IDEAS[S.sub.id - 1];
@@ -1192,6 +1639,7 @@ function checkInput(ph) {
   if ($("check-mc")) $("check-mc").addEventListener("click", () => { log("mc-open", { where: "check", id: x.id }); mcShow($("check-box"), MC[x.id].check, checkPick, () => checkInput(ph)); });
 }
 function checkPick(o) {
+  S.qStreak = 0;
   const x = IDEAS[S.sub.id - 1], right = MC[x.id].check.find((c) => c[1] === "right")[0], ok = o.k === "right";
   // a pick is the easy way out (Aneesh): a right pick doesn't count as applying it until you say why
   log("check", { id: x.id, mc: true, verdict: o.k }); ev({ where: "check", idea: x.id, q: x.check.q, a: `${o.t} (picked from choices)`, mc: true, verdict: ok ? "picked-right" : o.k }); updateRead("check");
@@ -1214,24 +1662,41 @@ The idea they should show: ${x.teach}
 Judge against exactly what the question asks. "right" = answers it with the key idea, in their own words. "partly" = says something true but leaves out part of what the question asks (for example explains the problem but not the fix). "wrong" = off.
 Be fair to rough wording and speech-to-text slips. True details that go beyond the idea are "right", not "mixed".
 Also ${MARKS_RULE}.
+Also ${PROBE_RULE}${noRepeat()}. Only probe when the verdict is "right" (to see if a right-sounding answer is really understood); otherwise "probes": [].
 This is try ${S.sub.tries} of ${S.sub.maxTries || 2}. ${S.sub.tries < (S.sub.maxTries || 2) ? "Don't give the answer away in \"missing\": say what part of the question is still unanswered." : "This is the last try: \"missing\" may say the missing piece plainly."}
-Reply JSON only: {"verdict": "right|partly|wrong", "marks": [{"text": "exact phrase", "kind": "right", "note": "why"}], "got": "what they got right, max 14 words, second person; empty if nothing", "missing": "what's still missing, max 14 words; empty if right"}`);
+Lesson cards for this idea (index: question): ${x.subs.map((c, i) => `${i}: "${c.q}"`).join(", ")}. If the verdict isn't "right", "card" = the one card that would best fill what's missing (else null).
+"why": true only if their answer already explains WHY it works in their own words (not just what happens), else false.
+Reply JSON only: {"verdict": "right|partly|wrong", "why": false, "probes": [], "marks": [{"text": "exact phrase", "kind": "right", "note": "why"}], "got": "what they got right, max 14 words, second person; empty if nothing", "missing": "what's still missing, max 14 words; empty if right", "card": null}`);
   if (!r || !r.verdict) r = idk ? { verdict: "wrong", got: "", missing: "" } : { verdict: x.check.ok(text) ? "right" : "partly", got: "", missing: x.check.ok(text) ? "" : x.check.hint, marks: wordMarks(x, text) };
-  const said = idk ? "" : `<div class="ans-mid">${markAnswer(text, r.marks)}${markNotes(r.marks, text) || legend(r.marks)}</div>`
+  const cprobes = idk || r.verdict !== "right" ? [] : cleanProbes(r.probes, text);
+  const said = (idk ? "" : " ")
     + (r.got ? `<p class="fbline ok"><b>✓ You got:</b> ${esc(r.got)}</p>` : "") + (r.missing && r.verdict !== "right" ? `<p class="fbline miss"><b>✗ Missing:</b> ${esc(r.missing)}</p>` : "");
-  log("check", { id: x.id, verdict: r.verdict, tries: S.sub.tries, idk }); ev({ where: "check", idea: x.id, q: x.check.q, a: idk ? "" : text, idk, verdict: r.verdict, try: S.sub.tries }); updateRead("check");
+  log("check", { id: x.id, verdict: r.verdict, tries: S.sub.tries, idk }); ev({ where: "check", idea: x.id, q: x.check.q, a: idk ? "" : text, idk, verdict: r.verdict, try: S.sub.tries, rights: (Array.isArray(r.marks) ? r.marks : []).filter((m) => m && m.kind === "right").length }); updateRead("check");
+  const ckctx = { where: "check", idea: x.id, q: x.check.q, text, teach: x.teach, probes: cprobes, rounds: 0 };
+  $("check-box").innerHTML = ""; $("check-fb").innerHTML = "";
+  if (!idk) await new Promise((ok) => revealAnswer($("check-rv"), text, r.marks, cprobes.length ? ckctx : null, ok));
+  else $("check-rv").innerHTML = "";
+  if (!S.sub || S.sub.on !== "c") return;
   const right = r.verdict === "right";
-  if (!right && S.sub.tries < (S.sub.maxTries || 2)) {
+  const ci = right ? null : (Number.isInteger(+r.card) && x.subs[+r.card] && r.card !== null && !S.sub.seen.has(+r.card) ? +r.card : libOrder().find((i) => !S.sub.seen.has(i)));
+  if (!right && S.sub.tries < (S.sub.maxTries || 2) && !circling(x.id)) {
     $("check-fb").innerHTML = `<p class="verdict ${r.verdict === "partly" ? "half" : "no"}">${r.verdict === "partly" ? "Half there. Add the missing part." : "Not yet. One more try."}</p>${said}${!r.missing && !said ? `<p class="line small">Hint: ${esc(x.check.hint)}</p>` : ""}`;
-    return checkInput("Try again…");
+    checkInput("Try again…"); libOffer(x, ci); return;
   }
   S.done[x.id] = right ? "got" : "shown";
+  if (right && r.why === true && !idk) { // v18: they already said why: don't ask it again right away
+    S.why[x.id] = "explains"; log("why-shown", { id: x.id });
+    $("check-fb").innerHTML = `<p class="verdict ok">✓ Right, and you said why.</p>`;
+    $("check-box").innerHTML = selfRow("Back to the map. How sure do you feel?", false);
+    wireSelf(x, false); KB.cur = null; setTimeout(() => ring($("check-box").querySelector("[data-rec]")), 40);
+    return;
+  }
   if (right) {
     // v4: a right answer shows you can use it, not that you understand it. Ask why before it counts.
     // v5: the why is offered, not forced. Energy decides which button Kube rings.
     const hi = pace() === "high";
     $("check-fb").innerHTML = `<p class="verdict ok">✓ Right. You can apply it.</p>${said}<p class="proofnote">Saying <b>why</b> would show you understand it.</p>`;
-    $("check-box").innerHTML = `<div class="row"><button class="btn${hi ? "" : " ghost"}" data-k id="why-yes" ${hi ? "data-rec" : ""}>One more: why it works</button></div>${selfRow("Or back to the map. How sure do you feel?", !hi)}`;
+    $("check-box").innerHTML = `<div class="probes" id="ck-probes"></div><div class="row"><button class="btn${hi ? "" : " ghost"}" data-k id="why-yes" ${hi ? "data-rec" : ""}>One more: why it works</button></div>${selfRow("Or back to the map. How sure do you feel?", !hi)}`;
     $("why-yes").addEventListener("click", () => {
       choice("why", 1);
       $("check-fb").insertAdjacentHTML("beforeend", `<div class="msg kube-m" style="max-width:100%;margin:8px 0 12px">${esc(WHY[x.id])}</div>`);
@@ -1244,6 +1709,21 @@ Reply JSON only: {"verdict": "right|partly|wrong", "marks": [{"text": "exact phr
   }
   if (said) $("check-fb").innerHTML = `<p class="verdict ${r.verdict === "partly" ? "half" : "no"}">${r.verdict === "partly" ? "Half there" : "Not yet"}</p>${said}`;
   afterCheck(x, false, r, !said ? false : "keep");
+  if (stuck(x.id)) topicSwitch(x); else if (circling(x.id)) breather($("check-fb"), x.id, "circling"), libOffer(x, ci); else libOffer(x, ci);
+}
+function topicSwitch(x) {
+  S.later = S.later || {}; log("switch-offer", { id: x.id, misses: missesOn(x.id) });
+  if (!$("check-fb").querySelector(".breather")) breather($("check-fb"), x.id, "circling");
+  $("check-box").insertAdjacentHTML("afterbegin", `<div class="lib-offer"><small>This one's tricky. That's normal.</small><button class="btn" data-k id="sw-go" data-rec>Try a different question, come back later →</button></div>`);
+  $("sw-go").addEventListener("click", () => { S.later[x.id] = Date.now(); log("switch", { id: x.id }); closeSub(); });
+  KB.cur = null; setTimeout(() => ring($("sw-go")), 60);
+}
+// v13: one card from the library, offered right where they missed
+function libOffer(x, ci) {
+  if (ci == null || S.sub.seen.has(ci)) return;
+  log("lib-offer", { id: x.id, i: ci });
+  $("check-box").insertAdjacentHTML("afterbegin", `<div class="lib-offer"><small>This might help</small><button class="btn ghost" data-k id="lib-go">${esc(x.subs[ci].q)} →</button></div>`);
+  $("lib-go").addEventListener("click", () => { choice("extra", 1); pull(ci, "check-miss"); renderSub(); openCard(ci); });
 }
 async function whyAnswer(x, text, idk) {
   $("check-box").innerHTML = `<p class="thinking">Kube is checking…</p>`;
@@ -1253,12 +1733,30 @@ Why-question: "${WHY[x.id]}"
 They said: """${text}"""
 The idea: ${x.teach}
 Judge: "explains" (gives a real reason in their own words), "partly" (some reason, vague), or "no" (no reason, wrong, or just repeats the answer).
-Reply JSON only: {"verdict": "explains|partly|no", "say": "max 22 words, warm, building on their words; if not 'explains', give the missing reason in one plain sentence"}`);
+Also ${MARKS_RULE}.
+Also ${PROBE_RULE}${noRepeat()}. Probe only when the verdict is "partly"; otherwise "probes": [].
+Reply JSON only: {"verdict": "explains|partly|no", "marks": [{"text": "exact phrase", "kind": "right", "note": "why"}], "probes": [], "say": "max 22 words, warm, building on their words; if not 'explains', give the missing reason in one plain sentence"}`);
   if (!r || !r.verdict) r = idk ? { verdict: "no", say: "" } : { verdict: nWords(text) >= 12 && x.kw.test(text) ? "explains" : "partly", say: "" };
   S.why[x.id] = r.verdict; log("why", { id: x.id, verdict: r.verdict, idk });
   ev({ where: "why", idea: x.id, q: WHY[x.id], a: idk ? "" : text, idk, verdict: r.verdict }); updateRead("why");
-  $("check-fb").innerHTML = `<p class="verdict ${r.verdict === "explains" ? "ok" : "no"}">${r.verdict === "explains" ? "✓ You can say why. That's understanding." : r.verdict === "partly" ? "Part of the why." : "Not the why yet."}</p>${r.say ? `<p class="line small">${esc(r.say)}</p>` : ""}<div class="line">${esc(x.teach)}</div>`;
-  afterCheck(x, true, r, true);
+  const wprobes = idk || r.verdict !== "partly" ? [] : cleanProbes(r.probes, text);
+  const marks = Array.isArray(r.marks) ? r.marks.slice(0, 4) : [];
+  // v18: the missing reason pops out of the shakiest phrase instead of sitting underneath as a paragraph
+  const ok = r.verdict === "explains", weak = marks.find((m) => m && (m.kind === "mixed" || m.kind === "wrong"));
+  let sayLeft = ok ? "" : String(r.say || "");
+  if (sayLeft && weak) { weak.note = sayLeft; sayLeft = ""; }
+  $("check-fb").innerHTML = `<div id="why-rv"></div><div id="why-v"></div>`;
+  $("check-box").innerHTML = "";
+  const wctx = wprobes.length ? { where: "why", idea: x.id, q: WHY[x.id], text, teach: x.teach, probes: wprobes, rounds: 0 } : null;
+  const fin = () => {
+    // v20 (Aneesh): "Part of the why" read as nonsense, and stayed even after the follow-up cleared it up
+    const fixed = !ok && wctx && wctx.probes.some((q) => q.cleared);
+    if (fixed) { S.why[x.id] = "explains"; log("why-cleared", { id: x.id }); masteryNudge(); }
+    $("why-v").innerHTML = `<p class="verdict seq ${ok || fixed ? "ok" : r.verdict === "partly" ? "half" : "no"}">${ok ? "✓ You can say why. That's understanding." : fixed ? "✓ With that, you've said why." : r.verdict === "partly" ? "You've got part of the reason." : "That's not the reason yet."}</p>${sayLeft ? `<p class="line small seq">${esc(sayLeft)}</p>` : ""}${r.verdict === "no" && !fixed ? `<div class="line seq">${esc(x.teach)}</div>` : ""}`;
+    afterCheck(x, true, r, true);
+  };
+  if (idk) return fin();
+  revealAnswer($("why-rv"), text, marks, wctx, fin);
 }
 function afterCheck(x, right, r, skipFb) {
   if (skipFb === "keep") $("check-fb").insertAdjacentHTML("beforeend", `<p class="fbline" style="margin-top:12px"><b>The full answer:</b></p><div class="line">${esc(x.teach)}</div>`);
@@ -1323,12 +1821,15 @@ async function teachAnswer(text, idk) {
 They said: """${text}"""
 The six ideas a full answer covers:
 ${IDEAS.map((x) => `${x.id}: ${x.teach}`).join("\n")}
-Which ideas did they get across in their own words (rough wording is fine)? Reply JSON only: {"got": [ids], "say": "max 20 words, warm, quoting a few of their words"}`);
+Which ideas did they get across in their own words (rough wording is fine)?
+Also ${PROBE_RULE}${noRepeat()}.
+Reply JSON only: {"got": [ids], "probes": [], "say": "max 20 words, warm, quoting a few of their words"}`);
   if (!r || !Array.isArray(r.got)) r = { got: IDEAS.filter((x) => x.kw.test(text)).map((x) => x.id), say: "" };
   const got = new Set(r.got.map(Number)); log("teach", { got: [...got], words: nWords(text) });
   S.teach = { text, got: [...got], at: Date.now() }; ev({ where: "teach", q: "Why do teams that run apps online need Kubernetes?", a: text, got: [...got] }); updateRead("teach");
   const all = got.size >= 5;
-  $("teach-fb").innerHTML = `<div class="msg you" style="max-width:100%">${esc(text)}</div><div class="got">${IDEAS.map((x, i) => `<div class="${got.has(x.id) ? "y" : "n"}" style="animation-delay:${i * 0.12}s"><i>${got.has(x.id) ? "✓ you covered" : "missing"}</i>${esc(x.short)}</div>`).join("")}</div>${r.say ? `<p class="line small">${esc(r.say)}</p>` : ""}`;
+  const tprobes = cleanProbes(r.probes, text);
+  $("teach-fb").innerHTML = `<div class="msg you" style="max-width:100%">${markAnswer(text, probeMarks(tprobes))}</div><div class="got">${IDEAS.map((x, i) => `<div class="${got.has(x.id) ? "y" : "n"}" style="animation-delay:${i * 0.12}s"><i>${got.has(x.id) ? "✓ you covered" : "missing"}</i>${esc(x.short)}</div>`).join("")}</div>${r.say ? `<p class="line small">${esc(r.say)}</p>` : ""}`;
   const miss = IDEAS.filter((x) => !got.has(x.id));
   $("teach-box").innerHTML = all ? `<p class="verdict ok">You can explain why Kubernetes exists.</p><div class="row"><button class="btn" data-k id="teach-end" data-rec>See what Kube thinks you know →</button><button class="btn ghost" data-k id="teach-again">Say it again, better</button></div>`
     : `<p class="verdict no">${miss.length} idea${miss.length > 1 ? "s" : ""} missing.</p><div class="row"><button class="btn" data-k id="teach-fix" data-rec>Open “${esc(miss[0].short)}” again</button><button class="btn ghost" data-k id="teach-again">Try again</button><button class="btn ghost" data-k id="teach-end">Finish: see Kube's read →</button></div>`;
@@ -1337,6 +1838,7 @@ Which ideas did they get across in their own words (rough wording is fine)? Repl
   if ($("teach-map")) $("teach-map").addEventListener("click", () => { show("s-map"); renderMap(); });
   if ($("teach-fix")) $("teach-fix").addEventListener("click", () => { show("s-map"); renderMap(); openSub(miss[0].id); });
   KB.cur = null; setTimeout(ringDefault, 40);
+  if (tprobes.length) { $("teach-box").insertAdjacentHTML("afterbegin", `<div class="probes" id="t-probes"></div>`); runProbes($("t-probes"), { where: "teach", idea: null, q: "Why do teams that run apps online need Kubernetes?", text, teach: "", probes: tprobes, rounds: 0 }, { onDone: ringDefault }); }
 }
 
 // ---------- v2: Kube's read of what you understand ----------
@@ -1350,10 +1852,10 @@ S.group = qp === "b" ? "b" : qp === "random" ? (Math.random() < 0.5 ? "a" : "b")
 S.why = {}; S.steer = null; S.drawn = new Set(); S.pendingFix = null; S.fixOffered = new Set();
 S.picLog = []; S.ans = {}; S.seenCards = {}; S.terms = {}; S.drillOffered = new Set(); S.sig = { acts: [], answers: [], choices: [], skim: [] }; S.E = { score: 55, core: 55, label: "Steady", why: [] }; S.esnaps = []; S.warm = null;
 S.self = {}; S.ev = []; S.snaps = []; S.read = null; S.pre = null; S.teach = null; S.feedback = null;
-function ev(e) { S.ev.push({ t: Date.now() - RUN.started, ...e }); }
+function ev(e) { e = { t: Date.now() - RUN.started, ...e }; momentum(e); S.ev.push(e); }
 const live = () => S.group === "a";
 // v4: three levels of proof per idea. A right answer alone is not proof of understanding.
-const LVL = ["no evidence", "said it", "applied it", "explained why"], CAP = [15, 45, 70, 95];
+const LVL = ["no evidence", "said it", "applied it", "explained why"], CAP = [0, 45, 70, 95];
 function proof(id) {
   if (S.why[id] === "explains" || (S.teach && S.teach.got.includes(id))) return 3;
   if (S.ev.some((e) => e.where === "check" && e.idea === id && e.verdict === "right")) return 2;
@@ -1385,7 +1887,7 @@ function readPrompt() {
 The six ideas:
 ${IDEAS.map((x) => `${x.id}: ${x.teach}`).join("\n")}
 
-Everything the learner has said so far, in order (where = talk before the lesson / guess before seeing an idea / drill = a word check / fuzzy = said a word is still fuzzy / check = applying it to a new case / why = asked why after a right answer / self = their own rating / teach = explaining it back):
+Everything the learner has said so far, in order (where = talk before the lesson / guess before seeing an idea / drill = a word check / fuzzy = said a word is still fuzzy / check = applying it to a new case / why = asked why after a right answer / self = their own rating / teach = explaining it back / probe = Kube's follow-up on a vague, unsure or mixed-up spot in their previous answer):
 ${S.ev.map((e) => `[${e.where}${e.idea ? " idea " + e.idea : ""}${e.word ? " word " + e.word : ""}${e.verdict ? " verdict " + e.verdict : ""}] ${e.q ? "Q: " + e.q + " | " : ""}A: ${e.idk ? "I don't know." : e.a}`).join("\n")}
 They have also looked at the lesson cards for ideas: ${IDEAS.filter((x) => S.done[x.id]).map((x) => x.id).join(", ") || "none yet"}.
 
@@ -1393,7 +1895,7 @@ Rules:
 - Base everything only on their own words. Having seen a card is not understanding it. Naming a term is not knowing it.
 - "understands": things they showed they get, each with a few of their exact words as the quote.
 - "gaps": kind "misconception" = something they said that is wrong or mixed up (quote it); kind "missing" = an idea they haven't shown yet or couldn't apply.
-- "conf": your confidence 0-100 that they really understand each idea. No evidence = 0-15. A right answer is NOT proof of understanding: saying something right-sounding = at most 45, applying it to a new case = at most 70, explaining WHY in their own words = up to 95.
+- "conf": your confidence 0-100 that they really understand each idea. No evidence (or only "I don't know") = 0. A right answer is NOT proof of understanding: saying something right-sounding = at most 45, applying it to a new case = at most 70, explaining WHY in their own words = up to 95.
 - For each gap, "card": the number of the lesson card below that would best fix it (or null).
 Lesson cards per idea: ${IDEAS.map((x) => `idea ${x.id}: ${x.subs.map((c, i) => `${i} "${c.q}"`).join(", ")}`).join("; ")}
 - "overall": confidence 0-100 they could explain part 1 to a friend now.
@@ -1409,7 +1911,7 @@ async function updateRead(trigger) {
   let r = await askClaude(readPrompt());
   if (!r || typeof r !== "object" || typeof r.overall !== "number") r = readFallback(); else r.by = "claude";
   r.conf = r.conf || {}; r.lvl = {}; IDEAS.forEach((x) => { r.lvl[x.id] = proof(x.id); r.conf[x.id] = Math.max([0, 0, 30, 55][r.lvl[x.id]], Math.min(CAP[r.lvl[x.id]], Math.round(+r.conf[x.id] || 0))); });
-  r.overall = Math.min(Math.round(+r.overall || 0), Math.round(IDEAS.reduce((a, x) => a + r.conf[x.id], 0) / IDEAS.length) + 10);
+  r.overall = Math.min(Math.round(+r.overall || 0), Math.round(IDEAS.reduce((a, x) => a + r.conf[x.id], 0) / IDEAS.length));
   r.understands = (r.understands || []).slice(0, 8); r.gaps = (r.gaps || []).slice(0, 8);
   if (r.terms && typeof r.terms === "object") Object.entries(r.terms).forEach(([w, v]) => { if (WORDS[w] && v && ["ok", "shaky", "unknown"].includes(v.s) && !(S.terms[w] && S.terms[w].by === "drill")) S.terms[w] = { s: v.s, quote: String(v.quote || "").slice(0, 120), by: r.by }; });
   r.energy = typeof r.energy === "string" ? r.energy.slice(0, 140) : "";
@@ -1438,15 +1940,15 @@ function readCols(r) {
   const right = `<div class="energy" data-energy>${energyHTML()}</div><h3>Not yet, or mixed up</h3><p class="rsub">Misconceptions first, then what's missing. Kube works on these next.</p><ul>${g}</ul>${words}<p class="upd"></p>`;
   return { left, right };
 }
-function renderRead(prev) {
+let renderRead = function (prev) {
   const c = readCols(S.read);
   $("read-l").innerHTML = c.left; $("read-r").innerHTML = c.right;
   if (!$("read-pop").hidden) openReadPop();
-  const wide = innerWidth >= 1180 && live() && $("s-start").hidden && $("s-end").hidden;
+  const wide = !!S.readOn && innerWidth >= 1180 && live() && $("s-start").hidden && $("s-end").hidden;
   $("read-l").hidden = $("read-r").hidden = !wide; document.body.classList.toggle("reading", wide);
-  $("read-btn").hidden = true;
+  $("read-btn").hidden = !(live() && $("s-start").hidden && $("s-end").hidden); $("read-btn").textContent = S.readOn ? "Hide Kube's read" : "Kube's read";
   // v3: narrow screens (like the claude.ai side panel) get the side-by-side as a strip across the top, always visible
-  const strip = !wide && live() && $("s-start").hidden && $("s-end").hidden;
+  const strip = !!S.readOn && !wide && live() && $("s-start").hidden && $("s-end").hidden;
   $("read-strip").hidden = !strip; document.body.classList.toggle("stripped", strip);
   if (strip) {
     const r = S.read, gs = r ? [...r.gaps].sort((a, b) => (b.kind === "misconception") - (a.kind === "misconception")) : [];
@@ -1456,7 +1958,7 @@ function renderRead(prev) {
       <div><p class="rs-t no">Not yet / mixed up</p><ul>${gs.length ? gs.slice(0, 2).map((x) => li(x, x.kind === "misconception" ? "mis" : "")).join("") : `<li class="none">${r ? "Nothing yet" : "Answer the first question"}</li>`}</ul></div></div>`;
     document.documentElement.style.setProperty("--stripH", $("read-strip").offsetHeight + "px");
   }
-  if (prev && live() && !wide && S.read && S.read.overall !== prev.overall) { $("read-btn").classList.remove("flash"); void $("read-btn").offsetWidth; $("read-btn").classList.add("flash"); }
+  if (false && prev && live() && !wide && S.read && S.read.overall !== prev.overall) { $("read-btn").classList.remove("flash"); void $("read-btn").offsetWidth; $("read-btn").classList.add("flash"); }
 }
 function openReadPop() {
   const c = readCols(S.read); log("read-open");
@@ -1464,9 +1966,12 @@ function openReadPop() {
   $("read-pop").innerHTML = `<div class="read-pop-in"><div class="read">${c.left}</div><div class="read r">${c.right}</div><div class="row"><button class="btn" data-k id="read-close" data-rec>Close</button></div></div>`;
   $("read-close").addEventListener("click", () => { $("read-pop").hidden = true; KB.cur = null; ringDefault(); });
 }
-$("read-btn").addEventListener("click", openReadPop); $("read-strip").addEventListener("click", openReadPop);
+// v13 (Aneesh, Oct 31): too many words on screen. Kube's read is hidden until asked for (R or this button).
+const _renderRead = renderRead; renderRead = function (prev) { _renderRead(prev); masteryShow(); };
+function toggleRead() { S.readOn = !S.readOn; log("read-toggle", { on: S.readOn }); renderRead(); if (!$("s-map").hidden && !S.sub) renderMap(true); }
+$("read-btn").addEventListener("click", toggleRead); $("read-strip").addEventListener("click", openReadPop);
 addEventListener("resize", () => renderRead());
-document.addEventListener("keydown", (e) => { if ((e.key === "r" || e.key === "R") && live() && document.activeElement.tagName !== "TEXTAREA" && (!$("read-strip").hidden || document.body.classList.contains("reading"))) { e.preventDefault(); $("read-pop").hidden ? openReadPop() : $("read-close").click(); } });
+document.addEventListener("keydown", (e) => { if ((e.key === "r" || e.key === "R") && live() && document.activeElement.tagName !== "TEXTAREA" && $("s-start").hidden) { e.preventDefault(); if (!$("read-pop").hidden) $("read-close").click(); toggleRead(); } });
 function grpPill() { $("grp").textContent = `Group ${S.group.toUpperCase()} · ${live() ? "live read" : "read at the end"}`; }
 $("grp").addEventListener("click", () => { S.group = live() ? "b" : "a"; S.groupFrom = "switched"; log("group-switch", { group: S.group }); grpPill(); renderRead(); });
 grpPill();
@@ -1492,15 +1997,16 @@ async function endShow() {
     <table class="cmp"><thead><tr><th>Idea</th><th>You said</th><th>Kube's confidence</th><th>Teach-back</th><th></th></tr></thead><tbody>${rows}</tbody></table>
     <div class="end-cols"><div class="read">${c.left}</div><div class="read r">${c.right}</div></div>
     <div class="selfrate" id="end-q"><p>${live() ? "Did seeing Kube's read while you learned help?" : "Does this match what you thought you knew?"}</p><div class="row">${(live() ? ["It helped", "Didn't notice it", "It distracted me"] : ["Yes", "Partly", "No, it surprised me"]).map((t, i) => `<button class="btn ghost" data-k data-fb="${i}" ${i === 0 ? "data-rec" : ""}>${t}</button>`).join("")}</div></div>
-    <div class="row" style="margin-top:16px"><button class="btn ghost" data-k id="end-dl">Download this run's data</button><button class="btn ghost" data-k id="end-map">← Back to the map</button><span class="saved" id="saved"></span></div>`;
+    <div class="row" style="margin-top:16px"><button class="btn ghost" data-k id="end-dl">Download this run's data</button><button class="btn ghost" data-k id="end-map">← Back to the map</button><span class="saved" id="saved"></span></div><p class="end-host"><button id="end-host">For the host: problems report</button></p>`;
   $("end-card").querySelectorAll("[data-fb]").forEach((b) => b.addEventListener("click", () => { S.feedback = b.textContent; log("feedback", { v: S.feedback }); $("end-q").innerHTML = `<p>Thanks: “${esc(S.feedback)}”.</p>`; saveRun(true); ring($("end-dl")); }));
+  $("end-host").addEventListener("click", () => hostOpen("this"));
   $("end-dl").addEventListener("click", downloadRun); $("end-map").addEventListener("click", () => { show("s-map"); renderMap(); });
   saveRun(true); KB.cur = null; setTimeout(ringDefault, 60);
 }
 
 // ---------- v2: saving each run ----------
 function runData() {
-  return { v: "part1-v10", pics: { mode: PICS_MODE, log: S.picLog }, warmup: S.warm, energy: S.E, energySnaps: S.esnaps, signals: { answers: S.sig.answers, choices: S.sig.choices, skims: S.sig.skim.length }, terms: S.terms, guesses: S.ans, run: RUN.id, group: S.group, groupFrom: S.groupFrom, started: new Date(RUN.started).toISOString(), ms: Date.now() - RUN.started,
+  return { v: "part1-v20", readOn: !!S.readOn, label: S.label || undefined, clock: MINS ? { mins: MINS, started: CLK.start ? CLK.start - RUN.started : null, offered: CLK.offered, up: CLK.up } : null, pics: { mode: PICS_MODE, log: S.picLog }, warmup: S.warm, energy: S.E, energySnaps: S.esnaps, signals: { answers: S.sig.answers, choices: S.sig.choices, skims: S.sig.skim.length }, terms: S.terms, guesses: S.ans, run: RUN.id, group: S.group, groupFrom: S.groupFrom, started: new Date(RUN.started).toISOString(), ms: Date.now() - RUN.started,
     ua: navigator.userAgent.slice(0, 120), screen: `${innerWidth}x${innerHeight}`, pre: S.pre, talkKnown: S.known, done: S.done, self: S.self, teach: S.teach, feedback: S.feedback,
     finalRead: S.read, snaps: S.snaps, evidence: S.ev, events: LOG.slice(-400).map((e) => ({ ...e, t: e.t - RUN.started })) };
 }
@@ -1531,14 +2037,14 @@ function keysStart() {
     <div><span>${K("←")}${K("↑")}${K("→")}${K("↓")}</span><p>Move the orange ring</p></div>
     <div><span>${K("Enter")}</span><p>Choose what's ringed</p></div>
     <div><span>${K("Esc")}</span><p>Back out</p></div>
-    ${live() ? `<div><span>${K("R")}</span><p>Open Kube's read of you</p></div>` : ""}
+    ${live() ? `<div><span>${K("R")}</span><p>Show or hide Kube's read of you</p></div>` : ""}
     <div><span>${K("Aa")}</span><p>In an answer box: type${micOk() ? " or talk" : ""}. ${K("Enter")} sends, ${K("↓")} leaves the box.</p></div></div>
     <div class="row"><button class="btn" data-k id="keys-ok" data-rec>Got it →</button></div>`;
   $("keys-ok").addEventListener("click", keysChoice);
 }
 function keysChoice() {
   log("keys-ok");
-  $("keys-body").innerHTML = `<p class="kq">Want a few warm-up questions first?</p><p class="muted" style="margin:0 0 14px">Up to 3. Kube uses them to skip what you already know. No score.</p>
+  $("keys-body").innerHTML = `<p class="kq">Want a few warm-up questions first?</p><p class="muted" style="margin:0 0 14px">Up to 6, fewer if Kube learns enough sooner. No score.</p>
     <div class="row"><button class="btn" data-k id="warm-yes" data-rec>Yes, ask me</button><button class="btn ghost" data-k id="warm-no">Straight to learning</button></div>`;
   $("warm-yes").addEventListener("click", () => { S.warm = true; choice("warmup", 1); talkStart(); });
   $("warm-no").addEventListener("click", () => { S.warm = false; choice("warmup", -1); log("talk-skip", { n: 0 }); shipStart(); });
@@ -1565,6 +2071,12 @@ function energy() {
   if (no) { sc -= Math.min(15, no * 5); why.push(`skipped ${no} extra${no > 1 ? "s" : ""}`); }
   if (S.sig.skim.filter((t) => now - t < 120000).length >= 3) { sc -= 10; why.push("clicking through fast"); }
   const core = sc, idle = now - lastAct, busy = S.sig.acts.filter((t) => now - t < 60000).length;
+  // v18 (Aneesh): also how long since they last answered, and whether they left the tab
+  const lastA = S.sig.answers.length ? S.sig.answers[S.sig.answers.length - 1].t : RUN.started, sinceA = now - lastA;
+  const away = (S.sig.away || []).filter((t) => now - t < 180000).length;
+  if (document.hidden) { sc -= 25; why.unshift("switched to another tab"); }
+  else if (away >= 2) { sc -= 10; why.push(`left the tab ${away} times`); }
+  if (sinceA > 150000 && !S.teach) { sc -= 8; why.push(`no answer for ${Math.round(sinceA / 60000)} min`); }
   if (idle > 45000) { sc -= 22; why.unshift(`quiet for ${Math.round(idle / 1000)} s`); }
   else if (idle > 20000) { sc -= 8; why.unshift("paused"); }
   else if (busy >= 30) { sc += 6; why.push("lots of key/mouse activity"); }
@@ -1622,7 +2134,7 @@ function openDrill(w, mode, then) {
 }
 function drillAsk() {
   const W = WORDS[S.drill.w];
-  $("drill-body").innerHTML = `<p class="line">${S.drill.tries || S.drill.mode === "show" ? "Now say it in your own words." : `In your own words: what's ${esc(an(W.w))}?`}</p>${answerBox("drill", "A few words…", S.drill.tries || S.drill.mode === "show" ? `<button class="btn ghost" data-k id="drill-close">Later</button>` : `<button class="btn ghost" data-k id="drill-show">Show me first</button>`)}`;
+  $("drill-body").innerHTML = `<p class="line">${S.drill.tries || S.drill.mode === "show" ? "Now say it in your own words." : `In your own words: what does “${esc(W.w.toLowerCase())}” mean?`}</p>${answerBox("drill", "A few words…", S.drill.tries || S.drill.mode === "show" ? `<button class="btn ghost" data-k id="drill-close">Later</button>` : `<button class="btn ghost" data-k id="drill-show">Show me first</button>`)}`;
   wireAnswer($("drill-body"), drillAnswer);
   if ($("drill-show")) $("drill-show").addEventListener("click", () => { S.drill.mode = "show"; drillParts(null); });
   if ($("drill-close")) $("drill-close").addEventListener("click", closeDrill);
@@ -1654,7 +2166,7 @@ Reply JSON only: {"covered": [indices], "mixed": "if they mixed it up with somet
   r.covered = r.covered.map(Number).filter((i) => D.parts[i]);
   r.verdict = r.covered.length === D.parts.length ? "ok" : r.covered.length ? "shaky" : "unknown";
   S.terms[w] = { s: r.verdict, quote: idk ? "" : t.slice(0, 120), by: "drill" };
-  log("drill-answer", { w, verdict: r.verdict, tries: S.drill.tries }); ev({ where: "drill", word: w, q: `What's ${an(W.w)}?`, a: idk ? "" : t, idk, verdict: r.verdict }); updateRead("drill");
+  log("drill-answer", { w, verdict: r.verdict, tries: S.drill.tries }); ev({ where: "drill", word: w, q: `What does "${W.w.toLowerCase()}" mean?`, a: idk ? "" : t, idk, verdict: r.verdict }); updateRead("drill");
   drillParts(r);
 }
 function closeDrill() {
@@ -1664,8 +2176,175 @@ function closeDrill() {
   if (then) then(); else ringDefault();
 }
 
+// ---------- v12 (Oct 31): test day. A 15-minute clock, and a problems report for the host ----------
+// Aneesh: the point is to map what the learner understands and doesn't, and expose the problems they hit while learning.
+// People commit more when they know when it ends, so the clock is shown; it never forces anything.
+// ?mins=15 (default) sets the length, ?mins=0 turns the clock off.
+const MINS = (() => { const m = new URLSearchParams(location.search).get("mins"); return m != null && !isNaN(+m) ? Math.max(0, +m) : 15; })();
+const CLK = { start: null, offered: 0, up: false, offerAt: Math.round(MINS * 60 * 0.75), reofferAt: Math.round(MINS * 60 * 0.88) };
+if (MINS) $("len-pill").textContent = `${MINS} min`;
+const teachBegun = () => LOG.some((e) => e.e === "teach-start");
+function clockStart() { if (!MINS || CLK.start) return; CLK.start = Date.now(); log("clock-start", { mins: MINS }); clockTick(); }
+function clockTick() {
+  if (!CLK.start) return;
+  const el = $("clock"), sec = (Date.now() - CLK.start) / 1000, left = Math.max(0, MINS * 60 - sec), onEnd = !$("s-end").hidden;
+  el.hidden = onEnd || !$("s-start").hidden;
+  const doneN = Object.keys(S.done).length, mins = Math.ceil(left / 60);
+  const where = !$("s-teach").hidden ? "Explaining it back" : `${doneN} of ${IDEAS.length} ideas`;
+  const tl = left <= 0 ? "time's up" : left < 60 ? "under a minute left" : `about ${mins} min left`;
+  const offer = !teachBegun() && sec >= CLK.offerAt && left > 0;
+  el.innerHTML = `<span>${esc(where)} · ${tl}</span>${offer ? `<b>Explain it back →</b>` : ""}`;
+  el.classList.toggle("go", offer);
+  if (!teachBegun() && !onEnd && ((CLK.offered === 0 && sec >= CLK.offerAt) || (CLK.offered === 1 && sec >= CLK.reofferAt))) { CLK.offered++; clockOffer(left); }
+  if (left <= 0 && !CLK.up) { CLK.up = true; log("time-up", { screen: (document.querySelector(".screen:not([hidden])") || {}).id, done: doneN, teach: teachBegun() }); $("clock-card").hidden = true; updateRead("time"); saveRun(true); }
+}
+setInterval(clockTick, 1000);
+function clockOffer(left) {
+  log("clock-offer", { n: CLK.offered, left: Math.round(left) });
+  const c = $("clock-card"), m = Math.max(1, Math.round(left / 60));
+  c.innerHTML = `<p><b>Ready to explain it back?</b> That's where the gaps show up.</p>
+    <div class="row"><button class="btn" data-k id="cc-go" data-rec>Explain it now</button><button class="btn ghost" data-k id="cc-later">${CLK.offered === 1 ? "One more question first" : "Keep going"}</button></div>`;
+  c.hidden = false;
+  $("cc-go").addEventListener("click", () => { log("clock-go", { from: "card" }); goTeach(); });
+  $("cc-later").addEventListener("click", () => { log("clock-later", { n: CLK.offered }); c.hidden = true; KB.cur = null; ringDefault(); });
+  KB.cur = null; setTimeout(() => ring($("cc-go")), 40);
+}
+function goTeach() {
+  $("clock-card").hidden = true;
+  if (!$("drill").hidden && S.drill) { S.drill = null; $("drill").hidden = true; $("drill").innerHTML = ""; }
+  if (!$("wordcard").hidden) { closeWord.then = null; $("wordcard").hidden = true; }
+  if (!$("read-pop").hidden) $("read-pop").hidden = true;
+  if (S.sub) closeSub();
+  kubeHide(); teachStart();
+}
+$("clock").addEventListener("click", () => { if ($("clock").classList.contains("go")) { log("clock-go", { from: "pill" }); goTeach(); } });
+document.querySelectorAll("[data-pre]").forEach((b) => b.addEventListener("click", clockStart));
+
+// ---------- the problems report: what they got, what they didn't, and where they got stuck ----------
+const mmss = (ms) => { const s = Math.max(0, Math.round(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+const IDEA_SHORT = (id) => (IDEAS[id - 1] ? `${id} · ${IDEAS[id - 1].short}` : "");
+function reportModel(d) {
+  const r = d.finalRead || { conf: {}, lvl: {}, gaps: [], understands: [] }, evs = d.evidence || [], events = d.events || [], done = d.done || {};
+  const ideas = IDEAS.map((x) => {
+    const conf = Math.round(+((r.conf || {})[x.id]) || 0), lvl = (r.lvl || {})[x.id] || 0;
+    const mis = (r.gaps || []).filter((g) => g.idea === x.id && g.kind === "misconception");
+    const miss = (r.gaps || []).filter((g) => g.idea === x.id && g.kind !== "misconception");
+    const und = (r.understands || []).filter((u) => u.idea === x.id);
+    const touched = !!done[x.id] || evs.some((e) => e.idea === x.id) || events.some((e) => (e.e === "open" && e.id === x.id));
+    const taught = d.teach && (d.teach.got || []).includes(x.id);
+    let st = "notreached";
+    if (mis.length) st = "mixed"; else if (conf >= 60) st = "got"; else if (conf >= 30) st = "shaky"; else if (touched || taught) st = "missing";
+    const quote = (mis[0] && mis[0].quote) || (und[0] && und[0].quote) || (miss[0] && miss[0].quote) || "";
+    const note = (mis[0] && mis[0].text) || (st === "got" ? (und[0] && und[0].text) : (miss[0] && miss[0].text) || (und[0] && und[0].text)) || "";
+    const noteOut = r.by === "words" && taught ? "Covered it in the teach-back (word matching, so check their wording)." : note;
+    const self = d.self && d.self[x.id] != null ? ["not really", "kind of", "sure"][d.self[x.id]] : null;
+    const selfP = d.self && d.self[x.id] != null ? [20, 55, 90][d.self[x.id]] : null;
+    const mv = evs.filter((e) => e.idea === x.id && e.moved != null), bf = mv.length ? { moved: mv.filter((e) => e.moved).length, flat: mv.filter((e) => !e.moved).length } : null;
+    return { id: x.id, short: x.short, bf, st, conf, lvl, quote, note: noteOut, taught: d.teach ? !!taught : null, self, over: selfP != null && selfP - conf >= 40, under: selfP != null && conf - selfP >= 40 };
+  });
+  // Where they got stuck, in order.
+  const P = [];
+  const add = (t, kind, text, quote) => P.push({ t, kind, text, quote: quote || "" });
+  evs.forEach((e) => {
+    const on = e.idea ? ` (idea ${IDEA_SHORT(e.idea)})` : e.word ? ` (word “${e.word}”)` : "";
+    if (e.idk && e.where !== "self") add(e.t, "idk", `Said “I don't know”${on}`, e.q);
+    else if (e.where === "check" && e.verdict && !/right/.test(e.verdict)) add(e.t, "wrong", `Couldn't apply it to a new case${on}${e.try ? `, try ${e.try}` : ""}`, e.a);
+    else if (e.where === "check" && e.mc) add(e.t, "easy", `Picked from multiple choice instead of explaining${on}`, e.a);
+    else if (e.where === "guess" && e.verdict && e.verdict !== "right" && !e.idk) add(e.t, "guess", `First guess was ${e.verdict === "mixed" || e.verdict === "partly" ? "partly right" : "off"}${on}`, e.a);
+    else if (e.where === "why" && e.verdict && e.verdict !== "explains") add(e.t, "why", `Got it right but couldn't say why${on}`, e.a);
+    else if (e.where === "fuzzy") add(e.t, "word", `Said a word was still fuzzy${on}`);
+    else if (e.where === "drill" && e.verdict && !/right|ok/.test(e.verdict)) add(e.t, "word", `Word check didn't land${on}`, e.a);
+    else if (e.where === "probe" && e.verdict && !/right|clear|explains/.test(e.verdict)) add(e.t, "probe", `Follow-up on a vague spot still unclear${on}`, e.a);
+    else if (e.where === "self" && e.idea) { const it = ideas[e.idea - 1]; if (it && it.over && e.a === "sure") add(e.t, "over", `Rated themselves “sure” but Kube's read is ${it.conf}%${on}`); }
+  });
+  (r.gaps || []).filter((g) => g.kind === "misconception").forEach((g) => add(null, "mixed", `Mixed up${g.idea ? ` (idea ${IDEA_SHORT(g.idea)})` : ""}: ${g.text}`, g.quote));
+  let prev = null;
+  events.forEach((e) => {
+    if (e.e === "flat" && e.flat === 2) add(e.t, "stuck", `Two answers in a row didn't move forward, so Kube switched to showing (idea ${IDEA_SHORT(e.idea)})`);
+    if (e.e === "switch-offer") add(e.t, "stuck", `Still stuck after that, Kube offered another topic (idea ${IDEA_SHORT(e.id)})`);
+    if (e.e === "guess-skip") add(e.t, "skip", `Skipped the guess and asked to be shown (idea ${IDEA_SHORT(e.id)})`);
+    if (e.e === "probe-skip") add(e.t, "skip", `Skipped a follow-up question${e.idea ? ` (idea ${IDEA_SHORT(e.idea)})` : ""}`);
+    if (e.e === "fix-later") add(e.t, "skip", `Put off untangling a mix-up (idea ${IDEA_SHORT(e.idea)})`);
+    if (e.e === "clock-later") add(e.t, "skip", "Kept going instead of explaining it back");
+    if (e.e === "energy" && /Fading|Checked out/.test(e.label)) add(e.t, "energy", `Energy dropped to “${e.label}”`);
+    if (prev && e.t - prev.t > 45000 && !/^(read|save|pic-|kube-muted|relay|energy|clock-start)/.test(e.e)) add(prev.t, "pause", `Went quiet for ${Math.round((e.t - prev.t) / 1000)} s${prev.e === "card" ? ` on a lesson card (idea ${IDEA_SHORT(prev.id)})` : prev.e === "open" ? ` after opening idea ${IDEA_SHORT(prev.id)}` : prev.e === "check-open" ? " on a check question" : ""}`);
+    if (!/^(read|save|pic-|kube-muted|relay)/.test(e.e)) prev = e;
+  });
+  P.sort((a, b) => (a.t == null) - (b.t == null) || (a.t || 0) - (b.t || 0));
+  for (let i = P.length - 1; i > 0; i--) { const a = P[i - 1], b = P[i]; if (a.text === b.text && !b.quote) { a.n = (a.n || 1) + (b.n || 1); P.splice(i, 1); } }
+  const reached = ideas.filter((i) => i.st !== "notreached").length;
+  const counts = ["got", "shaky", "mixed", "missing", "notreached"].reduce((o, k) => ({ ...o, [k]: ideas.filter((i) => i.st === k).length }), {});
+  const summary = `${counts.got} of 6 solid${counts.shaky ? `, ${counts.shaky} shaky` : ""}${counts.mixed ? `, ${counts.mixed} mixed up` : ""}${counts.missing ? `, ${counts.missing} missing` : ""}${counts.notreached ? `, ${counts.notreached} never reached` : ""}.`;
+  return { ideas, P, reached, counts, summary, r, teach: d.teach, d };
+}
+const ST_LABEL = { got: "Got it", shaky: "Shaky", mixed: "Mixed up", missing: "Missing", notreached: "Never reached" };
+const P_LABEL = { stuck: "No progress", idk: "I don't know", wrong: "Wrong on a check", easy: "Easy way out", guess: "Off guess", why: "Can't say why", word: "Fuzzy word", probe: "Still vague", over: "Overconfident", mixed: "Mix-up", skip: "Skipped", energy: "Energy", pause: "Long pause" };
+function reportHTML(d) {
+  const m = reportModel(d), dur = mmss(d.ms || 0), when = d.started ? new Date(d.started).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
+  const kinds = m.P.reduce((o, p) => ({ ...o, [p.kind]: (o[p.kind] || 0) + (p.n || 1) }), {});
+  return `<div class="rep">
+    <p class="eyebrow">Host view · not for the learner</p>
+    <h2>What ${d.label ? esc(d.label) : "this learner"} understands, and where they got stuck</h2>
+    <p class="muted">${esc(when)} · ${dur} in the app · warm-up ${d.warmup ? "yes" : "skipped"} · started saying they knew ${["nothing", "a little", "a fair bit", "a lot"][d.pre] || "?"} · ${d.teach ? "explained it back" : "never reached teach-back"}${d.finalRead && d.finalRead.by === "words" ? " · graded by word matching only" : ""}</p>
+    <p class="rep-sum">${esc(m.summary)}</p>
+    <div class="rep-map">${m.ideas.map((i) => `<div class="rep-i st-${i.st}"><div class="rep-h"><b>${esc(i.id + " · " + i.short)}</b><span class="tag">${ST_LABEL[i.st]}</span></div>
+      ${i.st !== "notreached" ? `<div class="bar"><i style="width:${i.conf}%"></i></div><small>Kube ${i.conf}% · ${LVL[i.lvl] || "no evidence"}${i.self ? ` · they said “${i.self}”` : ""}${i.over ? " · <b class=warn>feels surer than they are</b>" : ""}${i.taught != null ? ` · teach-back ${i.taught ? "✓" : "missing"}` : ""}</small>` : ""}
+      ${i.bf ? `<small>Back-and-forth: ${i.bf.moved} moved forward, ${i.bf.flat} stuck</small>` : ""}${i.note ? `<p>${esc(i.note)}</p>` : ""}${i.quote ? `<em>“${esc(i.quote)}”</em>` : ""}</div>`).join("")}</div>
+    <h3>Problems they hit (${m.P.reduce((a, p) => a + (p.n || 1), 0)})</h3>
+    ${Object.keys(kinds).length ? `<p class="rep-kinds">${Object.entries(kinds).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<span class="pill">${P_LABEL[k] || k} × ${n}</span>`).join(" ")}</p>` : ""}
+    ${m.P.length ? `<ol class="rep-p">${m.P.map((p) => `<li class="pk-${p.kind}"><span class="t">${p.t == null ? "end" : mmss(p.t)}</span><div>${esc(p.text)}${p.n ? ` <b>× ${p.n}</b>` : ""}${p.quote ? `<em>“${esc(String(p.quote).slice(0, 220))}”</em>` : ""}</div></li>`).join("")}</ol>` : `<p class="muted">No stuck moments logged.</p>`}
+    ${m.teach ? `<h3>Their teach-back</h3><blockquote>${esc(m.teach.text)}</blockquote>` : ""}
+    ${m.r && m.r.reconcile ? `<h3>Kube's take</h3><p>${esc(m.r.reconcile)}</p>` : ""}
+  </div>`;
+}
+function reportText(d) {
+  const m = reportModel(d);
+  return [`Part 1 run ${d.run}${d.label ? ` (${d.label})` : ""}, ${d.started || ""}, ${mmss(d.ms || 0)} in app, teach-back: ${d.teach ? "yes" : "no"}`, m.summary, "",
+    ...m.ideas.map((i) => `${i.id}. ${i.short}: ${ST_LABEL[i.st]}${i.st !== "notreached" ? ` (Kube ${i.conf}%, ${LVL[i.lvl]})` : ""}${i.over ? ", feels surer than they are" : ""}${i.bf ? `, back-and-forth ${i.bf.moved} moved / ${i.bf.flat} stuck` : ""}${i.note ? `. ${i.note}` : ""}${i.quote ? ` "${i.quote}"` : ""}`),
+    "", "Problems:", ...m.P.map((p) => `- ${p.t == null ? "end" : mmss(p.t)} ${p.text}${p.n ? ` (x${p.n})` : ""}${p.quote ? `: "${p.quote}"` : ""}`),
+    ...(d.teach ? ["", `Teach-back: "${d.teach.text}"`] : [])].join("\n");
+}
+// The host screen: this run, past saved runs, or a downloaded run file.
+const HOST = { runs: [], cur: null };
+async function hostOpen(which) {
+  log("host-open", { which }); $("host").hidden = false; document.body.classList.add("hosting");
+  if (which === "this") { await new Promise((ok) => { const w = () => readBusy ? setTimeout(w, 200) : ok(); w(); }); return hostShow(JSON.parse(JSON.stringify(runData()))); }
+  $("host").innerHTML = `<div class="host-in"><div class="row host-top"><b>Past runs</b><span class="muted" id="host-msg">Loading…</span><span style="flex:1"></span><label class="btn ghost">Open a run file<input type="file" accept=".json,application/json" id="host-file" hidden></label><button class="btn ghost" id="host-x">Close</button></div><div id="host-list"></div></div>`;
+  $("host-x").addEventListener("click", hostClose); $("host-file").addEventListener("change", hostFile);
+  try {
+    const db = window.claude && claude.use ? await claude.use("db") : null, user = window.claude && claude.use ? await claude.use("user") : null;
+    if (!db || !user) { $("host-msg").textContent = "Saved runs only show inside claude.ai. Open a downloaded run file instead."; return; }
+    const uid = await user.id(), snap = await db.collection(`runs/${uid}/runs`).get();
+    HOST.runs = snap.docs.map((s) => ({ id: s.id, ...JSON.parse(JSON.stringify(s.data() || {})) })).sort((a, b) => String(b.started).localeCompare(String(a.started)));
+    $("host-msg").textContent = HOST.runs.length ? `${HOST.runs.length} saved on this account` : "No saved runs yet.";
+    $("host-list").innerHTML = HOST.runs.map((d, i) => { const m = reportModel(d); return `<button class="host-run" data-i="${i}"><b>${esc(d.label || "Unnamed")} · ${d.started ? esc(new Date(d.started).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })) : ""}</b><span>${mmss(d.ms || 0)} · ${esc(d.v || "")} · ${esc(m.summary)} · ${m.P.length} problems</span></button>`; }).join("");
+    $("host-list").querySelectorAll("[data-i]").forEach((b) => b.addEventListener("click", () => hostShow(HOST.runs[+b.dataset.i], true)));
+  } catch (e) { $("host-msg").textContent = `Couldn't load runs (${(e && (e.code || e.message)) || "error"}). Open a downloaded run file instead.`; }
+}
+function hostFile(e) {
+  const f = e.target.files && e.target.files[0]; if (!f) return;
+  f.text().then((t) => { try { hostShow(JSON.parse(t)); } catch (_) { $("host-msg").textContent = "That file isn't a run file."; } });
+}
+function hostShow(d, saved) {
+  HOST.cur = d;
+  $("host").innerHTML = `<div class="host-in"><div class="row host-top"><button class="btn ghost" id="host-back">← All runs</button><span style="flex:1"></span>
+    <input id="host-label" placeholder="Who was this? (first name)" value="${esc(d.label || "")}"><button class="btn ghost" id="host-copy">Copy as text</button><button class="btn ghost" id="host-x">Close</button></div>
+    <span class="muted" id="host-msg"></span>${reportHTML(d)}</div>`;
+  $("host-x").addEventListener("click", hostClose); $("host-back").addEventListener("click", () => hostOpen("list"));
+  $("host-copy").addEventListener("click", async () => { const t = reportText(HOST.cur); try { await navigator.clipboard.writeText(t); $("host-msg").textContent = "Copied. Paste it into the project chat."; } catch (_) { const ta = document.createElement("textarea"); ta.value = t; document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove(); $("host-msg").textContent = "Copied."; } });
+  $("host-label").addEventListener("change", async () => {
+    const v = $("host-label").value.trim().slice(0, 40); HOST.cur.label = v; if (HOST.cur.run === RUN.id) S.label = v;
+    $("host").querySelector(".rep h2").textContent = `What ${v || "this learner"} understands, and where they got stuck`;
+    try { const db = await claude.use("db"), user = await claude.use("user"); if (db && user) { await db.doc(`runs/${await user.id()}/runs/${HOST.cur.run}`).update({ label: v }); $("host-msg").textContent = "Name saved."; } } catch (_) { $("host-msg").textContent = HOST.cur.run === RUN.id ? "Name kept for this run." : "Couldn't save the name here."; }
+    if (HOST.cur.run === RUN.id) saveRun(true);
+  });
+}
+function hostClose() { $("host").hidden = true; $("host").innerHTML = ""; document.body.classList.remove("hosting"); KB.cur = null; ringDefault(); }
+$("host-link").addEventListener("click", () => hostOpen("list"));
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("host").hidden) { e.stopPropagation(); hostClose(); } }, true);
+
 show("s-start");
-window.__p1 = { markAnswer, S, IDEAS, LOG, openSub, teachStart, mapStart, endShow, runData, updateRead, openDrill, energy, tickEnergy, pace };
+window.__p1 = { hostOpen, reportModel, reportText, clockStart, CLK, goTeach, markAnswer, S, IDEAS, LOG, openSub, teachStart, mapStart, endShow, runData, updateRead, openDrill, energy, tickEnergy, pace };
 </script>
 </body>
 </html>
